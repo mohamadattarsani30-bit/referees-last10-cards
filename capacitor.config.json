@@ -1,0 +1,8 @@
+{
+  "appId": "com.mohamadattar.referees10",
+  "appName": "کارت زرد ۱۰ بازی داوران",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
