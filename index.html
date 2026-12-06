@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آمار کارت زرد ۱۰ بازی اخیر داوران | football-data.co.uk</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    body {
+      font-family: 'Inter', 'Tahoma', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background-color: #090d16;
+      color: #e2e8f0;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .card-surface {
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px solid rgba(51, 65, 85, 0.7);
+    }
+    .custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+    .custom-scroll::-webkit-scrollbar-track { background: #0f172a; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: #334155; border-radius: 999px; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Toast -->
+  <div id="toast-box" class="fixed bottom-4 left-4 z-50 flex flex-col gap-2 max-w-sm"></div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-slate-950/95 backdrop-blur border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-black border border-amber-400/60 flex items-center justify-center shrink-0">
+          <div class="w-4 h-6 rounded-sm bg-yellow-400 -rotate-6 shadow-md shadow-yellow-400/40"></div>
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold text-white leading-tight">رتبه‌بندی کارت زرد ۱۰ بازی اخیر داوران</h1>
+          <p class="text-xs text-slate-400">منبع مستقیم: football-data.co.uk (با تاریخ دقیق، آمار Over 3.5 / 4.5 و تفکیک میزبان/میهمان)</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <span id="status-pill" class="inline-flex items-center gap-1.5 text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700">
+          <span id="status-dot" class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+          <span id="status-text">در حال بارگذاری داده...</span>
+        </span>
+        <button id="btn-refresh" type="button" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-xs px-3 py-1.5 rounded-lg transition">
+          بروزرسانی
+        </button>
+        <button id="btn-open-modal" type="button" class="bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs px-3 py-1.5 rounded-lg transition">
+          آپلود CSV / تنظیم مخزن
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-4">
+    <!-- KPI Row -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-4">
+      <div class="card-surface rounded-xl p-3">
+        <div class="text-xs text-slate-400">تعداد داوران نمایش‌داده‌شده</div>
+        <div id="kpi-refs" class="text-2xl font-bold text-amber-400 mt-0.5 tabular-nums">0</div>
+      </div>
+      <div class="card-surface rounded-xl p-3">
+        <div class="text-xs text-slate-400">سخت‌گیرترین داور (۱۰ بازی اخیر)</div>
+        <div id="kpi-strictest" class="text-sm font-bold text-rose-400 mt-1.5 truncate">---</div>
+      </div>
+      <div class="card-surface rounded-xl p-3">
+        <div class="text-xs text-slate-400">آسان‌گیرترین داور (۱۰ بازی اخیر)</div>
+        <div id="kpi-lenient" class="text-sm font-bold text-emerald-400 mt-1.5 truncate">---</div>
+      </div>
+      <div class="card-surface rounded-xl p-3">
+        <div class="text-xs text-slate-400">آخرین تاریخ قضاوت</div>
+        <div id="kpi-latest" class="text-base font-bold text-sky-400 mt-1 tabular-nums">---</div>
+      </div>
+    </section>
+
+    <!-- Filters & Sorting Bar -->
+    <section class="card-surface rounded-xl p-3 mb-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-2.5 items-center">
+      <div class="lg:col-span-2">
+        <label for="filter-league" class="block text-xs text-slate-400 mb-1">فیلتر لیگ</label>
+        <select id="filter-league" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-100 focus:outline-none focus:border-amber-400">
+          <option value="ALL">همه لیگ‌ها</option>
+        </select>
+      </div>
+
+      <div class="lg:col-span-2">
+        <label for="filter-tier" class="block text-xs text-slate-400 mb-1">سطح سخت‌گیری</label>
+        <select id="filter-tier" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-100 focus:outline-none focus:border-amber-400">
+          <option value="ALL">همه داوران</option>
+          <option value="strict">سخت‌گیر (میانگین ۴.۵+)</option>
+          <option value="mid">متعادل (۳.۵ تا ۴.۵)</option>
+          <option value="lenient">آسان‌گیر (زیر ۳.۵)</option>
+        </select>
+      </div>
+
+      <div class="lg:col-span-4">
+        <label for="sort-by" class="block text-xs text-slate-400 mb-1">مرتب‌سازی بر اساس</label>
+        <select id="sort-by" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-100 focus:outline-none focus:border-amber-400">
+          <option value="totalYc_desc">بیشترین کارت زرد در ۱۰ بازی اخیر (سخت‌گیرترین)</option>
+          <option value="totalYc_asc">کمترین کارت زرد در ۱۰ بازی اخیر (آسان‌گیرترین)</option>
+          <option value="over45_desc">بیشترین تعداد بازی بالای ۴.۵ کارت زرد</option>
+          <option value="over35_desc">بیشترین تعداد بازی بالای ۳.۵ کارت زرد</option>
+          <option value="awayYc_desc">بیشترین کارت زرد به تیم میهمان (سوگیری میزبانی)</option>
+          <option value="reds_desc">بیشترین کارت قرمز در ۱۰ بازی اخیر</option>
+          <option value="latest_desc">جدیدترین تاریخ قضاوت</option>
+        </select>
+      </div>
+
+      <div class="lg:col-span-2">
+        <label for="search-ref" class="block text-xs text-slate-400 mb-1">جستجوی نام داور</label>
+        <input id="search-ref" type="text" placeholder="مثلاً Taylor یا Oliver..." class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-amber-400">
+      </div>
+
+      <div class="lg:col-span-2 flex items-end h-full pt-4">
+        <label class="inline-flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+          <input id="only-full-10" type="checkbox" checked class="w-4 h-4 accent-amber-400 rounded">
+          <span>فقط ۱۰ بازی کامل</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- Main Layout: Referees Table + 10-Match Date Inspector -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+      <div class="lg:col-span-7 card-surface rounded-xl overflow-hidden">
+        <div class="px-4 py-2.5 border-b border-slate-800 flex items-center justify-between text-xs text-slate-400">
+          <span>برای دیدن تاریخ دقیق ۱۰ قضاوت اخیر، روی نام داور بزنید</span>
+          <span id="table-count" class="tabular-nums">0 داور</span>
+        </div>
+        <div class="overflow-x-auto custom-scroll max-h-[68vh]">
+          <table class="w-full text-right text-xs">
+            <thead class="sticky top-0 bg-slate-950/95 text-slate-400 border-b border-slate-800">
+              <tr>
+                <th class="py-2.5 px-2.5 font-medium">#</th>
+                <th class="py-2.5 px-2.5 font-medium">نام داور و لیگ</th>
+                <th class="py-2.5 px-2.5 font-medium text-center">جمع / میانگین</th>
+                <th class="py-2.5 px-2.5 font-medium text-center">Over 3.5 / 4.5</th>
+                <th class="py-2.5 px-2.5 font-medium text-center">روند ۱۰ بازی (جدید ← قدیم)</th>
+                <th class="py-2.5 px-2.5 font-medium text-left">آخرین بازی</th>
+              </tr>
+            </thead>
+            <tbody id="refs-tbody" class="divide-y divide-slate-800/70"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Inspector Panel -->
+      <div class="lg:col-span-5 card-surface rounded-xl p-4 lg:sticky lg:top-20">
+        <div class="flex items-start justify-between gap-2 pb-3 border-b border-slate-800">
+          <div>
+            <div class="text-xs text-amber-400 font-medium">جزئیات دقیق ۱۰ بازی اخیر داور (مرتب‌شده بر اساس تاریخ)</div>
+            <h2 id="ins-name" class="text-base font-bold text-white mt-0.5">یک داور را انتخاب کنید</h2>
+            <div id="ins-meta" class="text-xs text-slate-400 mt-0.5">---</div>
+          </div>
+          <span id="ins-tier-badge" class="text-xs px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700 shrink-0">---</span>
+        </div>
+
+        <div class="grid grid-cols-4 gap-2 my-3">
+          <div class="bg-slate-900/90 rounded-lg p-2 text-center border border-slate-800">
+            <div class="text-[11px] text-slate-400">جمع کارت زرد</div>
+            <div id="ins-total" class="text-lg font-bold text-amber-400 mt-0.5 tabular-nums">0</div>
+            <div id="ins-avg" class="text-[11px] text-slate-500 tabular-nums">0/بازی</div>
+          </div>
+          <div class="bg-slate-900/90 rounded-lg p-2 text-center border border-slate-800">
+            <div class="text-[11px] text-slate-400">میزبان / میهمان</div>
+            <div id="ins-ha" class="text-sm font-bold text-sky-400 mt-1 tabular-nums" dir="ltr">0 / 0</div>
+            <div class="text-[11px] text-slate-500">تفکیک کارت</div>
+          </div>
+          <div class="bg-slate-900/90 rounded-lg p-2 text-center border border-slate-800">
+            <div class="text-[11px] text-slate-400">Over 4.5</div>
+            <div id="ins-o45" class="text-lg font-bold text-rose-400 mt-0.5 tabular-nums">0/10</div>
+            <div id="ins-o35" class="text-[11px] text-slate-500 tabular-nums">O3.5: 0</div>
+          </div>
+          <div class="bg-slate-900/90 rounded-lg p-2 text-center border border-slate-800">
+            <div class="text-[11px] text-slate-400">کارت قرمز</div>
+            <div id="ins-reds" class="text-lg font-bold text-red-400 mt-0.5 tabular-nums">0</div>
+            <div id="ins-fpc" class="text-[11px] text-slate-500 tabular-nums">خطا/کارت: -</div>
+          </div>
+        </div>
+
+        <div class="text-xs text-slate-400 mb-2 flex items-center justify-between">
+          <span>بازه تاریخ ۱۰ قضاوت اخیر:</span>
+          <span id="ins-dates" class="text-emerald-400 font-medium tabular-nums" dir="ltr">---</span>
+        </div>
+
+        <div class="overflow-x-auto rounded-lg border border-slate-800">
+          <table class="w-full text-right text-xs">
+            <thead class="bg-slate-900 text-slate-400 border-b border-slate-800">
+              <tr>
+                <th class="py-2 px-2 font-medium">تاریخ دقیق</th>
+                <th class="py-2 px-2 font-medium">مسابقه</th>
+                <th class="py-2 px-2 font-medium text-center">میزبان/میهمان</th>
+                <th class="py-2 px-2 font-medium text-center">کل کارت</th>
+              </tr>
+            </thead>
+            <tbody id="ins-body" class="divide-y divide-slate-800/70 bg-slate-950/60"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal: Repo Config & CSV Upload -->
+  <div id="modal-cfg" class="fixed inset-0 z-40 bg-slate-950/80 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="card-surface rounded-2xl max-w-md w-full p-5">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-4">
+        <h3 class="text-sm font-bold text-white">تنظیم مخزن گیت‌هاب یا آپلود CSV</h3>
+        <button id="btn-close-modal" type="button" class="text-xs px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 hover:text-white">بستن</button>
+      </div>
+
+      <div class="space-y-4 text-xs">
+        <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-800 space-y-2">
+          <div class="font-semibold text-amber-400">۱. آدرس مخزن گیت‌هاب (خواندن data/referees_last10.json)</div>
+          <input id="in-repo" type="text" placeholder="mohamadattarsani30-bit/referees-last10-cards" dir="ltr" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-slate-100 text-left">
+          <button id="btn-save-repo" type="button" class="w-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold py-2 rounded-lg transition">ذخیره و دریافت خودکار</button>
+        </div>
+
+        <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-800 space-y-2">
+          <div class="font-semibold text-emerald-400">۲. آپلود مستقیم فایل CSV (مثلاً E0.csv یا E1.csv)</div>
+          <p class="text-slate-400">فایل CSV دارای ستون‌های `Referee`, `HY`, `AY` را انتخاب کنید تا آمار ۱۰ بازی اخیر هر داور بلافاصله استخراج شود.</p>
+          <input id="in-csv" type="file" accept=".csv,text/csv" class="w-full text-slate-300 file:ml-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:bg-slate-800 file:text-amber-300 file:text-xs">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const state = {
+      referees: [],
+      leagues: [],
+      selectedLeague: 'ALL',
+      tier: 'ALL',
+      sortBy: 'totalYc_desc',
+      search: '',
+      onlyFull10: true,
+      selectedRefId: null,
+      repoSlug: 'mohamadattarsani30-bit/referees-last10-cards'
+    };
+
+    try {
+      const saved = localStorage.getItem('ref10_repo_slug');
+      if (saved) state.repoSlug = saved;
+    } catch (e) {}
+
+    function showToast(msg, type = 'info') {
+      const box = document.getElementById('toast-box');
+      const el = document.createElement('div');
+      const cls = {
+        success: 'bg-emerald-950/95 border-emerald-500/50 text-emerald-200',
+        warn: 'bg-amber-950/95 border-amber-500/50 text-amber-200',
+        error: 'bg-rose-950/95 border-rose-500/50 text-rose-200',
+        info: 'bg-slate-800 border-slate-600 text-slate-100'
+      }[type] || 'bg-slate-800 border-slate-600 text-slate-100';
+      el.className = `px-3.5 py-2.5 rounded-xl border text-xs shadow-lg ${cls}`;
+      el.textContent = msg;
+      box.appendChild(el);
+      setTimeout(() => el.remove(), 4000);
+    }
+
+    function setStatus(mode, text) {
+      document.getElementById('status-text').textContent = text;
+      const dot = document.getElementById('status-dot');
+      dot.className = 'w-2 h-2 rounded-full ' + (
+        mode === 'ok' ? 'bg-emerald-400' :
+        mode === 'loading' ? 'bg-amber-400 animate-pulse' : 'bg-rose-400'
+      );
+    }
+
+    function cardPillCls(yc) {
+      if (yc >= 5) return 'bg-rose-500/25 text-rose-300 border-rose-500/50';
+      if (yc >= 3) return 'bg-amber-500/20 text-amber-300 border-amber-500/40';
+      return 'bg-emerald-500/15 text-emerald-300 border-emerald-500/40';
+    }
+
+    async function loadData() {
+      setStatus('loading', 'در حال دریافت آمار داوران...');
+      const ts = Date.now();
+      const slug = state.repoSlug.replace(/^https?:\/\/github\.com\//, '').replace(/\/$/, '');
+      const urls = [
+        `./data/referees_last10.json?t=${ts}`, `https://cdn.jsdelivr.net/gh/${slug}@main/data/referees_last10.json?t=${ts}`, `https://raw.githubusercontent.com/${slug}/main/data/referees_last10.json?t=${ts}` ];  for (const u of urls) { try { const r = await fetch(u, { cache: 'no-store' }); if (!r.ok) continue; const json = await r.json(); if (Array.isArray(json.referees) && json.referees.length > 0) { state.referees = json.referees; state.leagues = Array.isArray(json.leagues) ? json.leagues : []; state.selectedRefId = state.referees[0]?.id \vert{}\vert{} null; setStatus('ok', `متصل (${state.referees.length} داور)`);
+            populateLeagues();
+            renderAll();
+            return;
+          }
+        } catch (e) {}
+      }
+
+      setStatus('empty', 'در انتظار اجرای GitHub Actions');
+      renderAll();
+      showToast('فایل data/referees_last10.json هنوز پر نشده است. اکشن گیت‌هاب را اجرا کنید یا یک CSV آپلود کنید.', 'warn');
+    }
+
+    function populateLeagues() {
+      const sel = document.getElementById('filter-league');
+      const cur = state.selectedLeague;
+      const opts = ['<option value="ALL">همه لیگ‌ها</option>'];
+      state.leagues.forEach(lg => {
+        opts.push(`<option value="${lg.code}">${lg.name} (${lg.code}) —${lg.refCount} داور</option>`);
+      });
+      sel.innerHTML = opts.join('');
+      sel.value = Array.from(sel.options).some(o => o.value === cur) ? cur : 'ALL';
+      state.selectedLeague = sel.value;
+    }
+
+    function getFilteredSorted() {
+      const q = state.search.trim().toLowerCase();
+      const list = state.referees.filter(r => {
+        if (state.selectedLeague !== 'ALL') {
+          const inLg = r.primaryLeagueCode === state.selectedLeague || (Array.isArray(r.leaguesList) && r.leaguesList.includes(state.selectedLeague));
+          if (!inLg) return false;
+        }
+        if (state.onlyFull10 && r.matchesCount < 10) return false;
+        if (state.tier === 'strict' && r.avgYc < 4.5) return false;
+        if (state.tier === 'mid' && (r.avgYc < 3.5 || r.avgYc >= 4.5)) return false;
+        if (state.tier === 'lenient' && r.avgYc >= 3.5) return false;
+        if (q && !`${r.referee}${r.primaryLeagueName} ${r.primaryLeagueCode}`.toLowerCase().includes(q)) return false; return true; });  list.sort((a, b) => { switch (state.sortBy) { case 'totalYc_asc': return a.avgYc - b.avgYc \vert{}\vert{} a.totalYc10 - b.totalYc10; case 'over45_desc': return b.over45Count - a.over45Count \vert{}\vert{} b.avgYc - a.avgYc; case 'over35_desc': return b.over35Count - a.over35Count \vert{}\vert{} b.avgYc - a.avgYc; case 'awayYc_desc': return b.awayYc10 - a.awayYc10 \vert{}\vert{} b.avgYc - a.avgYc; case 'reds_desc': return b.redCards10 - a.redCards10 \vert{}\vert{} b.avgYc - a.avgYc; case 'latest_desc': return (b.latestDate \vert{}\vert{} '').localeCompare(a.latestDate \vert{}\vert{} ''); case 'totalYc_desc': default: return b.avgYc - a.avgYc \vert{}\vert{} b.totalYc10 - a.totalYc10; } }); return list; }  function renderAll() { const list = getFilteredSorted(); document.getElementById('kpi-refs').textContent = String(list.length); document.getElementById('table-count').textContent = `${list.length} داور`;
+
+      if (list.length > 0) {
+        const byStrict = [...list].sort((a, b) => b.avgYc - a.avgYc);
+        document.getElementById('kpi-strictest').textContent = `${byStrict[0].referee} (${byStrict[0].avgYc}/بازی)`;
+        const last = byStrict[byStrict.length - 1];
+        document.getElementById('kpi-lenient').textContent = `${last.referee} (${last.avgYc}/بازی)`;
+        const latest = list.reduce((mx, r) => (r.latestDate > mx ? r.latestDate : mx), '');
+        document.getElementById('kpi-latest').textContent = latest || '---';
+      } else {
+        document.getElementById('kpi-strictest').textContent = '---';
+        document.getElementById('kpi-lenient').textContent = '---';
+        document.getElementById('kpi-latest').textContent = '---';
+      }
+
+      const tbody = document.getElementById('refs-tbody');
+      if (list.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="6" class="py-10 px-4 text-center text-slate-400">داوری یافت نشد. اکشن <strong>Update Referees Last-10 Cards</strong> را در گیت‌هاب اجرا کنید یا فیلترها را تغییر دهید.</td></tr>`;
+        renderInspector(null);
+        return;
+      }
+
+      if (!list.some(r => r.id === state.selectedRefId)) {
+        state.selectedRefId = list[0].id;
+      }
+
+      tbody.innerHTML = list.map((r, idx) => {
+        const isSel = r.id === state.selectedRefId;
+        const pills = (r.last10 || []).map(m =>
+          `<span title="${m.date}:${m.home} vs ${m.away} (${m.totalYc} YC)" class="inline-flex items-center justify-center w-6 h-6 rounded border text-xs font-bold tabular-nums ${cardPillCls(m.totalYc)}">${m.totalYc}</span>`
+        ).join('');
+
+        return `
+          <tr data-rid="${r.id}" class="ref-row cursor-pointer transition hover:bg-slate-800/60 ${isSel ? 'bg-amber-500/10' : ''}">
+            <td class="py-2.5 px-2.5 text-slate-400 tabular-nums">${idx + 1}</td>
+            <td class="py-2.5 px-2.5">
+              <div class="font-bold text-white">${r.referee}</div>
+              <div class="text-slate-400 text-[11px]">${r.primaryLeagueName} (${r.primaryLeagueCode})</div>
+            </td>
+            <td class="py-2.5 px-2.5 text-center">
+              <span class="inline-block px-2 py-0.5 rounded-lg bg-amber-500/15 border border-amber-500/40 text-amber-300 font-bold tabular-nums">${r.totalYc10}</span>
+              <span class="text-slate-400 text-[11px] block tabular-nums mt-0.5">${r.avgYc}/بازی</span>
+            </td>
+            <td class="py-2.5 px-2.5 text-center tabular-nums">
+              <span class="text-amber-300 font-medium">${r.over35Count}/${r.matchesCount}</span>
+              <span class="text-slate-600 mx-0.5">|</span>
+              <span class="text-rose-300 font-medium">${r.over45Count}/${r.matchesCount}</span>
+            </td>
+            <td class="py-2.5 px-2.5">
+              <div class="flex flex-wrap items-center justify-center gap-1 max-w-[165px] mx-auto" dir="ltr">${pills}</div>
+            </td>
+            <td class="py-2.5 px-2.5 text-left text-emerald-400 tabular-nums whitespace-nowrap" dir="ltr">${r.latestDate}</td>
+          </tr>
+        `;
+      }).join('');
+
+      tbody.querySelectorAll('.ref-row').forEach(row => {
+        row.addEventListener('click', () => {
+          state.selectedRefId = row.dataset.rid;
+          renderAll();
+        });
+      });
+
+      const active = list.find(r => r.id === state.selectedRefId) || list[0];
+      renderInspector(active);
+    }
+
+    function renderInspector(ref) {
+      if (!ref) {
+        document.getElementById('ins-name').textContent = 'داوری انتخاب نشده';
+        document.getElementById('ins-meta').textContent = '---';
+        document.getElementById('ins-tier-badge').textContent = '---';
+        document.getElementById('ins-total').textContent = '0';
+        document.getElementById('ins-avg').textContent = '0/بازی';
+        document.getElementById('ins-ha').textContent = '0 / 0';
+        document.getElementById('ins-o45').textContent = '0/10';
+        document.getElementById('ins-o35').textContent = 'O3.5: 0';
+        document.getElementById('ins-reds').textContent = '0';
+        document.getElementById('ins-fpc').textContent = 'خطا/کارت: -';
+        document.getElementById('ins-dates').textContent = '---';
+        document.getElementById('ins-body').innerHTML = '';
+        return;
+      }
+
+      document.getElementById('ins-name').textContent = ref.referee;
+      document.getElementById('ins-meta').textContent = `${ref.primaryLeagueName} (${(ref.leaguesList || []).join(', ')}) — ${ref.matchesCount} قضاوت اخیر`;  const badge = document.getElementById('ins-tier-badge'); if (ref.avgYc >= 4.5) { badge.textContent = 'داور سخت‌گیر (Over)'; badge.className = 'text-xs px-2.5 py-0.5 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/40 shrink-0'; } else if (ref.avgYc < 3.5) { badge.textContent = 'داور آسان‌گیر (Under)'; badge.className = 'text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 shrink-0'; } else { badge.textContent = 'داور متعادل'; badge.className = 'text-xs px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700 shrink-0'; }  document.getElementById('ins-total').textContent = String(ref.totalYc10); document.getElementById('ins-avg').textContent = `${ref.avgYc}/بازی`;
+      document.getElementById('ins-ha').textContent = `${ref.homeYc10} /${ref.awayYc10}`;
+      document.getElementById('ins-o45').textContent = `${ref.over45Count}/${ref.matchesCount}`;
+      document.getElementById('ins-o35').textContent = `O3.5: ${ref.over35Count}`; document.getElementById('ins-reds').textContent = String(ref.redCards10); document.getElementById('ins-fpc').textContent = ref.foulsPerCard ? `خطا/کارت: ${ref.foulsPerCard}` : 'خطا/کارت: -';
+      document.getElementById('ins-dates').textContent = `${ref.oldestDate}  →${ref.latestDate}`;
+
+      document.getElementById('ins-body').innerHTML = (ref.last10 || []).map(m => `
+        <tr class="hover:bg-slate-800/40">
+          <td class="py-2 px-2 text-emerald-300 tabular-nums whitespace-nowrap" dir="ltr">${m.date}</td>
+          <td class="py-2 px-2">
+            <div class="text-white font-medium">${m.home} -${m.away}</div>
+            <div class="text-[10px] text-slate-500">${m.leagueCode} \vert{} نتیجه: ${m.score}</div>
+          </td>
+          <td class="py-2 px-2 text-center text-sky-300 tabular-nums" dir="ltr">${m.homeYc} /${m.awayYc}</td>
+          <td class="py-2 px-2 text-center">
+            <span class="font-bold text-amber-400 tabular-nums">${m.totalYc}</span>${m.reds > 0 ? `<span class="text-[10px] text-red-400 block">${m.reds} قرمز</span>` : ''}
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function parseUploadedCSV(text, fileName) {
+      const lines = text.replace(/^\uFEFF/, '').split(/\r?\n/).filter(l => l.trim());
+      if (lines.length < 2) { showToast('فایل CSV معتبر نیست.', 'error'); return; }
+      const headers = lines[0].split(',').map(h => h.trim());
+      const idx = n => headers.indexOf(n);
+      const iDate = idx('Date'), iRef = idx('Referee'), iHome = idx('HomeTeam'), iAway = idx('AwayTeam');
+      const iHG = idx('FTHG'), iAG = idx('FTAG'), iHY = idx('HY'), iAY = idx('AY'), iHR = idx('HR'), iAR = idx('AR'), iDiv = idx('Div');
+
+      if (iRef < 0 || iHY < 0 || iAY < 0 || iDate < 0) {
+        showToast('ستون‌های Referee / Date / HY / AY در این فایل پیدا نشد.', 'error');
+        return;
+      }
+
+      const refMap = {};
+      let divCode = fileName.replace(/\.csv$/i, '').toUpperCase() || 'CSV';
+
+      for (let r = 1; r < lines.length; r++) {
+        const c = lines[r].split(',');
+        const ref = (c[iRef] || '').trim();
+        const home = (c[iHome] || '').trim();
+        const away = (c[iAway] || '').trim();
+        const hy = parseInt(c[iHY], 10), ay = parseInt(c[iAY], 10);
+        const hg = parseInt(c[iHG], 10), ag = parseInt(c[iAG], 10);
+        if (!ref || !home || !away || isNaN(hy) || isNaN(ay)) continue;
+        if (iDiv >= 0 && c[iDiv]) divCode = c[iDiv].trim();
+
+        const p = (c[iDate] || '').trim().split('/');
+        if (p.length !== 3) continue;
+        const iso = `${p[2].length === 2 ? '20' + p[2] : p[2]}-${p[1].padStart(2, '0')}-${p[0].padStart(2, '0')}`; const ts = Date.parse(iso); if (isNaN(ts)) continue; const reds = (parseInt(c[iHR], 10) \vert{}\vert{} 0) + (parseInt(c[iAR], 10) \vert{}\vert{} 0);  (refMap[ref] = refMap[ref] \vert{}\vert{} []).push({ ts, date: iso, leagueCode: divCode, leagueName: `فایل ${divCode}`,
+          home, away, score: `${isNaN(hg) ? '-' : hg}-${isNaN(ag) ? '-' : ag}`,
+          homeYc: hy, awayYc: ay, totalYc: hy + ay, reds
+        });
+      }
+
+      const recs = Object.entries(refMap).map(([referee, arr]) => {
+        arr.sort((a, b) => b.ts - a.ts);
+        const last10 = arr.slice(0, 10);
+        const n = last10.length;
+        const totalYc10 = last10.reduce((s, m) => s + m.totalYc, 0);
+        const homeYc10 = last10.reduce((s, m) => s + m.homeYc, 0);
+        const awayYc10 = last10.reduce((s, m) => s + m.awayYc, 0);
+        const redCards10 = last10.reduce((s, m) => s + m.reds, 0);
+        const over35Count = last10.filter(m => m.totalYc >= 4).length;
+        const over45Count = last10.filter(m => m.totalYc >= 5).length;
+        return {
+          id: referee.toLowerCase().replace(/\s+/g, '-'),
+          referee, primaryLeagueCode: divCode, primaryLeagueName: `فایل ${divCode}`, leaguesList: [divCode], matchesCount: n, totalYc10, avgYc: Number((totalYc10 / n).toFixed(2)), homeYc10, awayYc10, redCards10, over35Count, over45Count, avgFouls: null, foulsPerCard: null, latestDate: last10[0].date, oldestDate: last10[n - 1].date, last10 }; });  if (recs.length === 0) { showToast('داوری در این فایل یافت نشد.', 'warn'); return; } state.referees = recs; state.leagues = [{ code: divCode, name: `فایل ${divCode}`, refCount: recs.length }];
+      state.selectedLeague = 'ALL';
+      state.selectedRefId = recs[0].id;
+      setStatus('ok', `CSV بارگذاری شد (${recs.length} داور)`); populateLeagues(); renderAll(); closeModal(); showToast(`${recs.length} داور با آمار ۱۰ بازی اخیر استخراج شد.`, 'success');
+    }
+
+    function openModal() {
+      document.getElementById('in-repo').value = state.repoSlug;
+      const m = document.getElementById('modal-cfg');
+      m.classList.remove('hidden'); m.classList.add('flex');
+    }
+    function closeModal() {
+      const m = document.getElementById('modal-cfg');
+      m.classList.add('hidden'); m.classList.remove('flex');
+    }
+
+    document.getElementById('filter-league').addEventListener('change', e => { state.selectedLeague = e.target.value; renderAll(); });
+    document.getElementById('filter-tier').addEventListener('change', e => { state.tier = e.target.value; renderAll(); });
+    document.getElementById('sort-by').addEventListener('change', e => { state.sortBy = e.target.value; renderAll(); });
+    document.getElementById('search-ref').addEventListener('input', e => { state.search = e.target.value; renderAll(); });
+    document.getElementById('only-full-10').addEventListener('change', e => { state.onlyFull10 = e.target.checked; renderAll(); });
+    document.getElementById('btn-refresh').addEventListener('click', loadData);
+    document.getElementById('btn-open-modal').addEventListener('click', openModal);
+    document.getElementById('btn-close-modal').addEventListener('click', closeModal);
+
+    document.getElementById('btn-save-repo').addEventListener('click', () => {
+      const val = document.getElementById('in-repo').value.trim();
+      if (!val || !val.includes('/')) { showToast('فرمت صحیح: username/repo-name', 'warn'); return; }
+      state.repoSlug = val;
+      try { localStorage.setItem('ref10_repo_slug', val); } catch (e) {}
+      closeModal();
+      loadData();
+    });
+
+    document.getElementById('in-csv').addEventListener('change', e => {
+      const f = e.target.files?.[0];
+      if (!f) return;
+      const reader = new FileReader();
+      reader.onload = ev => parseUploadedCSV(String(ev.target?.result || ''), f.name);
+      reader.readAsText(f);
+    });
+
+    loadData();
+  </script>
+</body>
+</html>
