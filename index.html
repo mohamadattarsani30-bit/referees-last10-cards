@@ -22,7 +22,7 @@
         </div>
         <div>
           <h1 class="text-sm sm:text-base font-bold text-white">کارت زرد ۱۰ بازی اخیر داوران</h1>
-          <p class="text-[11px] text-slate-400">منبع: football-data.co.uk (تاریخ دقیق و Over 3.5 / 4.5)</p>
+          <p class="text-[11px] text-slate-400">منبع: football-data.co.uk + ESPN (تاریخ دقیق و Over 3.5 / 4.5)</p>
         </div>
       </div>
       <div class="flex flex-wrap items-center gap-2">
@@ -167,9 +167,9 @@
       st('load', 'در حال دریافت آمار داوران...');
       const ts = Date.now(), sl = S.repo.replace(/^https?:\/\/github\.com\//,'').replace(/\/$/,'');
       const urls = [
-        './data/referees_last10.json?t=' + ts,
         'https://raw.githubusercontent.com/' + sl + '/main/data/referees_last10.json?t=' + ts,
-        'https://cdn.jsdelivr.net/gh/' + sl + '@main/data/referees_last10.json?t=' + ts
+        'https://cdn.jsdelivr.net/gh/' + sl + '@main/data/referees_last10.json?t=' + ts,
+        './data/referees_last10.json?t=' + ts
       ];
       for (let i = 0; i < urls.length; i++) {
         try {
