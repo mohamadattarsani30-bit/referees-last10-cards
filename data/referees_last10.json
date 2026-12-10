@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T01:00:43Z",
+  "updatedAt": "2026-12-10T13:19:23Z",
   "source": "football-data.co.uk + ESPN Public API",
   "windowSize": 10,
   "refereeCount": 345,
@@ -28424,6 +28424,51 @@
       ]
     },
     {
+      "id": "azzedine-souifi",
+      "referee": "Azzedine Souifi",
+      "primaryLeagueCode": "F1",
+      "primaryLeagueName": "لیگ ۱ فرانسه",
+      "leaguesList": [
+        "F1"
+      ],
+      "matchesCount": 2,
+      "totalYc10": 5,
+      "avgYc": 2.5,
+      "homeYc10": 3,
+      "awayYc10": 2,
+      "redCards10": 0,
+      "over35Count": 1,
+      "over45Count": 1,
+      "avgFouls": 24.5,
+      "foulsPerCard": 9.8,
+      "latestDate": "2026-09-19",
+      "oldestDate": "2026-08-29",
+      "last10": [
+        {
+          "date": "2026-09-19",
+          "leagueCode": "F1",
+          "home": "Angers",
+          "away": "Troyes",
+          "score": "2-0",
+          "homeYc": 3,
+          "awayYc": 2,
+          "totalYc": 5,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-29",
+          "leagueCode": "F1",
+          "home": "Lorient",
+          "away": "Troyes",
+          "score": "1-2",
+          "homeYc": 0,
+          "awayYc": 0,
+          "totalYc": 0,
+          "reds": 0
+        }
+      ]
+    },
+    {
       "id": "marc-bollengier",
       "referee": "Marc Bollengier",
       "primaryLeagueCode": "F1",
@@ -30724,40 +30769,6 @@
           "homeYc": 0,
           "awayYc": 1,
           "totalYc": 1,
-          "reds": 0
-        }
-      ]
-    },
-    {
-      "id": "azzedine-souifi",
-      "referee": "Azzedine Souifi",
-      "primaryLeagueCode": "F1",
-      "primaryLeagueName": "لیگ ۱ فرانسه",
-      "leaguesList": [
-        "F1"
-      ],
-      "matchesCount": 1,
-      "totalYc10": 0,
-      "avgYc": 0.0,
-      "homeYc10": 0,
-      "awayYc10": 0,
-      "redCards10": 0,
-      "over35Count": 0,
-      "over45Count": 0,
-      "avgFouls": 20.0,
-      "foulsPerCard": null,
-      "latestDate": "2026-08-29",
-      "oldestDate": "2026-08-29",
-      "last10": [
-        {
-          "date": "2026-08-29",
-          "leagueCode": "F1",
-          "home": "Lorient",
-          "away": "Troyes",
-          "score": "1-2",
-          "homeYc": 0,
-          "awayYc": 0,
-          "totalYc": 0,
           "reds": 0
         }
       ]
