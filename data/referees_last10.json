@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:32:59Z",
+  "updatedAt": "2026-12-17T00:23:14Z",
   "source": "football-data.co.uk + ESPN Public API",
   "windowSize": 10,
   "refereeCount": 345,
@@ -8,7 +8,7 @@
     {
       "code": "EC",
       "name": "نشنال لیگ انگلیس",
-      "refCount": 47
+      "refCount": 46
     },
     {
       "code": "I1",
@@ -16,19 +16,19 @@
       "refCount": 31
     },
     {
+      "code": "E2",
+      "name": "لیگ ۱ انگلیس",
+      "refCount": 28
+    },
+    {
       "code": "E1",
       "name": "چمپیونشیپ انگلیس",
       "refCount": 26
     },
     {
-      "code": "E2",
-      "name": "لیگ ۱ انگلیس",
-      "refCount": 26
-    },
-    {
       "code": "E3",
       "name": "لیگ ۲ انگلیس",
-      "refCount": 24
+      "refCount": 23
     },
     {
       "code": "D1",
@@ -61,13 +61,13 @@
       "refCount": 17
     },
     {
-      "code": "SC2",
-      "name": "لیگ ۱ اسکاتلند",
-      "refCount": 16
-    },
-    {
       "code": "E0",
       "name": "لیگ برتر انگلیس",
+      "refCount": 15
+    },
+    {
+      "code": "SC2",
+      "name": "لیگ ۱ اسکاتلند",
       "refCount": 15
     },
     {
@@ -88,7 +88,7 @@
     {
       "code": "SC1",
       "name": "چمپیونشیپ اسکاتلند",
-      "refCount": 8
+      "refCount": 9
     }
   ],
   "referees": [
@@ -1158,6 +1158,141 @@
       ]
     },
     {
+      "id": "l-doughty",
+      "referee": "L Doughty",
+      "primaryLeagueCode": "E2",
+      "primaryLeagueName": "لیگ ۱ انگلیس",
+      "leaguesList": [
+        "E2",
+        "E3",
+        "EC"
+      ],
+      "matchesCount": 10,
+      "totalYc10": 55,
+      "avgYc": 5.5,
+      "homeYc10": 24,
+      "awayYc10": 31,
+      "redCards10": 2,
+      "over35Count": 9,
+      "over45Count": 7,
+      "avgFouls": 23.9,
+      "foulsPerCard": 4.35,
+      "latestDate": "2026-12-15",
+      "oldestDate": "2026-08-29",
+      "last10": [
+        {
+          "date": "2026-12-15",
+          "leagueCode": "E2",
+          "home": "Barnsley",
+          "away": "Milton Keynes Dons",
+          "score": "1-1",
+          "homeYc": 2,
+          "awayYc": 2,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-12-12",
+          "leagueCode": "E3",
+          "home": "Tranmere",
+          "away": "York",
+          "score": "3-1",
+          "homeYc": 2,
+          "awayYc": 5,
+          "totalYc": 7,
+          "reds": 0
+        },
+        {
+          "date": "2026-12-01",
+          "leagueCode": "E2",
+          "home": "Notts County",
+          "away": "AFC Wimbledon",
+          "score": "1-1",
+          "homeYc": 0,
+          "awayYc": 1,
+          "totalYc": 1,
+          "reds": 0
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "E3",
+          "home": "Newport County",
+          "away": "Swindon",
+          "score": "2-0",
+          "homeYc": 2,
+          "awayYc": 4,
+          "totalYc": 6,
+          "reds": 0
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "E2",
+          "home": "Bradford",
+          "away": "Huddersfield",
+          "score": "0-3",
+          "homeYc": 3,
+          "awayYc": 4,
+          "totalYc": 7,
+          "reds": 1
+        },
+        {
+          "date": "2026-10-27",
+          "leagueCode": "E2",
+          "home": "Leicester",
+          "away": "Wigan",
+          "score": "3-0",
+          "homeYc": 4,
+          "awayYc": 4,
+          "totalYc": 8,
+          "reds": 0
+        },
+        {
+          "date": "2026-10-24",
+          "leagueCode": "EC",
+          "home": "Hartlepool",
+          "away": "Hornchurch",
+          "score": "2-1",
+          "homeYc": 2,
+          "awayYc": 2,
+          "totalYc": 4,
+          "reds": 1
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "E3",
+          "home": "Port Vale",
+          "away": "Exeter",
+          "score": "1-0",
+          "homeYc": 3,
+          "awayYc": 2,
+          "totalYc": 5,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-05",
+          "leagueCode": "E3",
+          "home": "Chesterfield",
+          "away": "Barnet",
+          "score": "3-3",
+          "homeYc": 3,
+          "awayYc": 3,
+          "totalYc": 6,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-29",
+          "leagueCode": "E3",
+          "home": "Crawley Town",
+          "away": "Bristol Rvs",
+          "score": "0-2",
+          "homeYc": 3,
+          "awayYc": 4,
+          "totalYc": 7,
+          "reds": 0
+        }
+      ]
+    },
+    {
       "id": "fabio-verissimo",
       "referee": "Fabio Verissimo",
       "primaryLeagueCode": "P1",
@@ -1404,141 +1539,6 @@
       ]
     },
     {
-      "id": "l-doughty",
-      "referee": "L Doughty",
-      "primaryLeagueCode": "E3",
-      "primaryLeagueName": "لیگ ۲ انگلیس",
-      "leaguesList": [
-        "E3",
-        "E2",
-        "EC"
-      ],
-      "matchesCount": 10,
-      "totalYc10": 54,
-      "avgYc": 5.4,
-      "homeYc10": 23,
-      "awayYc10": 31,
-      "redCards10": 2,
-      "over35Count": 8,
-      "over45Count": 7,
-      "avgFouls": 24.5,
-      "foulsPerCard": 4.54,
-      "latestDate": "2026-12-12",
-      "oldestDate": "2026-08-15",
-      "last10": [
-        {
-          "date": "2026-12-12",
-          "leagueCode": "E3",
-          "home": "Tranmere",
-          "away": "York",
-          "score": "3-1",
-          "homeYc": 2,
-          "awayYc": 5,
-          "totalYc": 7,
-          "reds": 0
-        },
-        {
-          "date": "2026-12-01",
-          "leagueCode": "E2",
-          "home": "Notts County",
-          "away": "AFC Wimbledon",
-          "score": "1-1",
-          "homeYc": 0,
-          "awayYc": 1,
-          "totalYc": 1,
-          "reds": 0
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "E3",
-          "home": "Newport County",
-          "away": "Swindon",
-          "score": "2-0",
-          "homeYc": 2,
-          "awayYc": 4,
-          "totalYc": 6,
-          "reds": 0
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "E2",
-          "home": "Bradford",
-          "away": "Huddersfield",
-          "score": "0-3",
-          "homeYc": 3,
-          "awayYc": 4,
-          "totalYc": 7,
-          "reds": 1
-        },
-        {
-          "date": "2026-10-27",
-          "leagueCode": "E2",
-          "home": "Leicester",
-          "away": "Wigan",
-          "score": "3-0",
-          "homeYc": 4,
-          "awayYc": 4,
-          "totalYc": 8,
-          "reds": 0
-        },
-        {
-          "date": "2026-10-24",
-          "leagueCode": "EC",
-          "home": "Hartlepool",
-          "away": "Hornchurch",
-          "score": "2-1",
-          "homeYc": 2,
-          "awayYc": 2,
-          "totalYc": 4,
-          "reds": 1
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "E3",
-          "home": "Port Vale",
-          "away": "Exeter",
-          "score": "1-0",
-          "homeYc": 3,
-          "awayYc": 2,
-          "totalYc": 5,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-05",
-          "leagueCode": "E3",
-          "home": "Chesterfield",
-          "away": "Barnet",
-          "score": "3-3",
-          "homeYc": 3,
-          "awayYc": 3,
-          "totalYc": 6,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-29",
-          "leagueCode": "E3",
-          "home": "Crawley Town",
-          "away": "Bristol Rvs",
-          "score": "0-2",
-          "homeYc": 3,
-          "awayYc": 4,
-          "totalYc": 7,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-15",
-          "leagueCode": "E2",
-          "home": "Reading",
-          "away": "Luton",
-          "score": "3-4",
-          "homeYc": 1,
-          "awayYc": 2,
-          "totalYc": 3,
-          "reds": 0
-        }
-      ]
-    },
-    {
       "id": "g-rollason",
       "referee": "G Rollason",
       "primaryLeagueCode": "EC",
@@ -1668,140 +1668,6 @@
           "homeYc": 3,
           "awayYc": 4,
           "totalYc": 7,
-          "reds": 0
-        }
-      ]
-    },
-    {
-      "id": "a-grieve",
-      "referee": "A Grieve",
-      "primaryLeagueCode": "SC3",
-      "primaryLeagueName": "لیگ ۲ اسکاتلند",
-      "leaguesList": [
-        "SC3",
-        "SC2"
-      ],
-      "matchesCount": 10,
-      "totalYc10": 54,
-      "avgYc": 5.4,
-      "homeYc10": 23,
-      "awayYc10": 31,
-      "redCards10": 0,
-      "over35Count": 8,
-      "over45Count": 6,
-      "avgFouls": 30.0,
-      "foulsPerCard": 5.56,
-      "latestDate": "2026-12-05",
-      "oldestDate": "2026-03-28",
-      "last10": [
-        {
-          "date": "2026-12-05",
-          "leagueCode": "SC3",
-          "home": "Kelty Hearts",
-          "away": "Spartans",
-          "score": "2-1",
-          "homeYc": 0,
-          "awayYc": 5,
-          "totalYc": 5,
-          "reds": 0
-        },
-        {
-          "date": "2026-11-14",
-          "leagueCode": "SC2",
-          "home": "Hamilton",
-          "away": "Ross County",
-          "score": "1-2",
-          "homeYc": 6,
-          "awayYc": 5,
-          "totalYc": 11,
-          "reds": 0
-        },
-        {
-          "date": "2026-11-07",
-          "leagueCode": "SC3",
-          "home": "Stranraer",
-          "away": "Stirling",
-          "score": "3-0",
-          "homeYc": 0,
-          "awayYc": 3,
-          "totalYc": 3,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "SC2",
-          "home": "Airdrie Utd",
-          "away": "Alloa",
-          "score": "1-0",
-          "homeYc": 2,
-          "awayYc": 2,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-05",
-          "leagueCode": "SC3",
-          "home": "Clyde",
-          "away": "Edinburgh City",
-          "score": "3-2",
-          "homeYc": 4,
-          "awayYc": 2,
-          "totalYc": 6,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-15",
-          "leagueCode": "SC2",
-          "home": "Alloa",
-          "away": "Montrose",
-          "score": "3-0",
-          "homeYc": 2,
-          "awayYc": 2,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-01",
-          "leagueCode": "SC3",
-          "home": "Stirling",
-          "away": "Dumbarton",
-          "score": "2-0",
-          "homeYc": 2,
-          "awayYc": 4,
-          "totalYc": 6,
-          "reds": 0
-        },
-        {
-          "date": "2026-04-25",
-          "leagueCode": "SC2",
-          "home": "East Fife",
-          "away": "Inverness C",
-          "score": "1-1",
-          "homeYc": 1,
-          "awayYc": 1,
-          "totalYc": 2,
-          "reds": 0
-        },
-        {
-          "date": "2026-04-18",
-          "leagueCode": "SC2",
-          "home": "Peterhead",
-          "away": "Queen of Sth",
-          "score": "1-1",
-          "homeYc": 3,
-          "awayYc": 4,
-          "totalYc": 7,
-          "reds": 0
-        },
-        {
-          "date": "2026-03-28",
-          "leagueCode": "SC3",
-          "home": "Annan Athletic",
-          "away": "Stranraer",
-          "score": "1-0",
-          "homeYc": 3,
-          "awayYc": 3,
-          "totalYc": 6,
           "reds": 0
         }
       ]
@@ -2327,6 +2193,141 @@
           "score": "2-1",
           "homeYc": 4,
           "awayYc": 3,
+          "totalYc": 7,
+          "reds": 0
+        }
+      ]
+    },
+    {
+      "id": "a-grieve",
+      "referee": "A Grieve",
+      "primaryLeagueCode": "SC1",
+      "primaryLeagueName": "چمپیونشیپ اسکاتلند",
+      "leaguesList": [
+        "SC1",
+        "SC3",
+        "SC2"
+      ],
+      "matchesCount": 10,
+      "totalYc10": 52,
+      "avgYc": 5.2,
+      "homeYc10": 22,
+      "awayYc10": 30,
+      "redCards10": 0,
+      "over35Count": 8,
+      "over45Count": 5,
+      "avgFouls": 29.2,
+      "foulsPerCard": 5.62,
+      "latestDate": "2026-12-15",
+      "oldestDate": "2026-04-18",
+      "last10": [
+        {
+          "date": "2026-12-15",
+          "leagueCode": "SC1",
+          "home": "Dunfermline",
+          "away": "Morton",
+          "score": "1-0",
+          "homeYc": 2,
+          "awayYc": 2,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "SC3",
+          "home": "Kelty Hearts",
+          "away": "Spartans",
+          "score": "2-1",
+          "homeYc": 0,
+          "awayYc": 5,
+          "totalYc": 5,
+          "reds": 0
+        },
+        {
+          "date": "2026-11-14",
+          "leagueCode": "SC2",
+          "home": "Hamilton",
+          "away": "Ross County",
+          "score": "1-2",
+          "homeYc": 6,
+          "awayYc": 5,
+          "totalYc": 11,
+          "reds": 0
+        },
+        {
+          "date": "2026-11-07",
+          "leagueCode": "SC3",
+          "home": "Stranraer",
+          "away": "Stirling",
+          "score": "3-0",
+          "homeYc": 0,
+          "awayYc": 3,
+          "totalYc": 3,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "SC2",
+          "home": "Airdrie Utd",
+          "away": "Alloa",
+          "score": "1-0",
+          "homeYc": 2,
+          "awayYc": 2,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-05",
+          "leagueCode": "SC3",
+          "home": "Clyde",
+          "away": "Edinburgh City",
+          "score": "3-2",
+          "homeYc": 4,
+          "awayYc": 2,
+          "totalYc": 6,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-15",
+          "leagueCode": "SC2",
+          "home": "Alloa",
+          "away": "Montrose",
+          "score": "3-0",
+          "homeYc": 2,
+          "awayYc": 2,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-01",
+          "leagueCode": "SC3",
+          "home": "Stirling",
+          "away": "Dumbarton",
+          "score": "2-0",
+          "homeYc": 2,
+          "awayYc": 4,
+          "totalYc": 6,
+          "reds": 0
+        },
+        {
+          "date": "2026-04-25",
+          "leagueCode": "SC2",
+          "home": "East Fife",
+          "away": "Inverness C",
+          "score": "1-1",
+          "homeYc": 1,
+          "awayYc": 1,
+          "totalYc": 2,
+          "reds": 0
+        },
+        {
+          "date": "2026-04-18",
+          "leagueCode": "SC2",
+          "home": "Peterhead",
+          "away": "Queen of Sth",
+          "score": "1-1",
+          "homeYc": 3,
+          "awayYc": 4,
           "totalYc": 7,
           "reds": 0
         }
@@ -9689,6 +9690,141 @@
       ]
     },
     {
+      "id": "o-mackey",
+      "referee": "O Mackey",
+      "primaryLeagueCode": "E2",
+      "primaryLeagueName": "لیگ ۱ انگلیس",
+      "leaguesList": [
+        "E2",
+        "EC",
+        "E3"
+      ],
+      "matchesCount": 10,
+      "totalYc10": 43,
+      "avgYc": 4.3,
+      "homeYc10": 17,
+      "awayYc10": 26,
+      "redCards10": 3,
+      "over35Count": 5,
+      "over45Count": 4,
+      "avgFouls": 27.2,
+      "foulsPerCard": 6.33,
+      "latestDate": "2026-12-15",
+      "oldestDate": "2026-09-19",
+      "last10": [
+        {
+          "date": "2026-12-15",
+          "leagueCode": "E2",
+          "home": "Doncaster",
+          "away": "Oxford",
+          "score": "1-0",
+          "homeYc": 4,
+          "awayYc": 5,
+          "totalYc": 9,
+          "reds": 0
+        },
+        {
+          "date": "2026-12-01",
+          "leagueCode": "E2",
+          "home": "Huddersfield",
+          "away": "Stevenage",
+          "score": "1-0",
+          "homeYc": 2,
+          "awayYc": 0,
+          "totalYc": 2,
+          "reds": 0
+        },
+        {
+          "date": "2026-11-24",
+          "leagueCode": "E2",
+          "home": "Bromley",
+          "away": "Wycombe",
+          "score": "1-1",
+          "homeYc": 0,
+          "awayYc": 2,
+          "totalYc": 2,
+          "reds": 0
+        },
+        {
+          "date": "2026-11-14",
+          "leagueCode": "E2",
+          "home": "AFC Wimbledon",
+          "away": "Blackpool",
+          "score": "1-0",
+          "homeYc": 4,
+          "awayYc": 3,
+          "totalYc": 7,
+          "reds": 1
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "E2",
+          "home": "Barnsley",
+          "away": "Oxford",
+          "score": "1-1",
+          "homeYc": 2,
+          "awayYc": 2,
+          "totalYc": 4,
+          "reds": 2
+        },
+        {
+          "date": "2026-10-27",
+          "leagueCode": "EC",
+          "home": "Wealdstone",
+          "away": "Solihull",
+          "score": "2-3",
+          "homeYc": 0,
+          "awayYc": 2,
+          "totalYc": 2,
+          "reds": 0
+        },
+        {
+          "date": "2026-10-20",
+          "leagueCode": "E3",
+          "home": "Cheltenham",
+          "away": "Fleetwood Town",
+          "score": "4-2",
+          "homeYc": 2,
+          "awayYc": 3,
+          "totalYc": 5,
+          "reds": 0
+        },
+        {
+          "date": "2026-10-10",
+          "leagueCode": "E3",
+          "home": "Newport County",
+          "away": "Colchester",
+          "score": "1-0",
+          "homeYc": 0,
+          "awayYc": 3,
+          "totalYc": 3,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-26",
+          "leagueCode": "EC",
+          "home": "Kidderminster",
+          "away": "Yeovil",
+          "score": "0-1",
+          "homeYc": 2,
+          "awayYc": 1,
+          "totalYc": 3,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "E2",
+          "home": "Burton",
+          "away": "Mansfield",
+          "score": "2-2",
+          "homeYc": 1,
+          "awayYc": 5,
+          "totalYc": 6,
+          "reds": 0
+        }
+      ]
+    },
+    {
       "id": "s-mulhall",
       "referee": "S Mulhall",
       "primaryLeagueCode": "E3",
@@ -10108,14 +10244,25 @@
       "avgYc": 4.3,
       "homeYc10": 17,
       "awayYc10": 26,
-      "redCards10": 1,
+      "redCards10": 2,
       "over35Count": 6,
       "over45Count": 5,
-      "avgFouls": 26.4,
-      "foulsPerCard": 6.14,
-      "latestDate": "2026-12-05",
-      "oldestDate": "2026-08-22",
+      "avgFouls": 26.3,
+      "foulsPerCard": 6.12,
+      "latestDate": "2026-12-15",
+      "oldestDate": "2026-08-29",
       "last10": [
+        {
+          "date": "2026-12-15",
+          "leagueCode": "SC2",
+          "home": "Cove Rangers",
+          "away": "East Kilbride",
+          "score": "1-2",
+          "homeYc": 3,
+          "awayYc": 1,
+          "totalYc": 4,
+          "reds": 1
+        },
         {
           "date": "2026-12-05",
           "leagueCode": "SC2",
@@ -10213,17 +10360,6 @@
           "homeYc": 2,
           "awayYc": 5,
           "totalYc": 7,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-22",
-          "leagueCode": "SC3",
-          "home": "Kelty Hearts",
-          "away": "Dumbarton",
-          "score": "3-1",
-          "homeYc": 3,
-          "awayYc": 1,
-          "totalYc": 4,
           "reds": 0
         }
       ]
@@ -18800,276 +18936,6 @@
       ]
     },
     {
-      "id": "o-mackey",
-      "referee": "O Mackey",
-      "primaryLeagueCode": "E2",
-      "primaryLeagueName": "لیگ ۱ انگلیس",
-      "leaguesList": [
-        "E2",
-        "EC",
-        "E3"
-      ],
-      "matchesCount": 10,
-      "totalYc10": 36,
-      "avgYc": 3.6,
-      "homeYc10": 13,
-      "awayYc10": 23,
-      "redCards10": 3,
-      "over35Count": 4,
-      "over45Count": 3,
-      "avgFouls": 27.1,
-      "foulsPerCard": 7.53,
-      "latestDate": "2026-12-01",
-      "oldestDate": "2026-09-01",
-      "last10": [
-        {
-          "date": "2026-12-01",
-          "leagueCode": "E2",
-          "home": "Huddersfield",
-          "away": "Stevenage",
-          "score": "1-0",
-          "homeYc": 2,
-          "awayYc": 0,
-          "totalYc": 2,
-          "reds": 0
-        },
-        {
-          "date": "2026-11-24",
-          "leagueCode": "E2",
-          "home": "Bromley",
-          "away": "Wycombe",
-          "score": "1-1",
-          "homeYc": 0,
-          "awayYc": 2,
-          "totalYc": 2,
-          "reds": 0
-        },
-        {
-          "date": "2026-11-14",
-          "leagueCode": "E2",
-          "home": "AFC Wimbledon",
-          "away": "Blackpool",
-          "score": "1-0",
-          "homeYc": 4,
-          "awayYc": 3,
-          "totalYc": 7,
-          "reds": 1
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "E2",
-          "home": "Barnsley",
-          "away": "Oxford",
-          "score": "1-1",
-          "homeYc": 2,
-          "awayYc": 2,
-          "totalYc": 4,
-          "reds": 2
-        },
-        {
-          "date": "2026-10-27",
-          "leagueCode": "EC",
-          "home": "Wealdstone",
-          "away": "Solihull",
-          "score": "2-3",
-          "homeYc": 0,
-          "awayYc": 2,
-          "totalYc": 2,
-          "reds": 0
-        },
-        {
-          "date": "2026-10-20",
-          "leagueCode": "E3",
-          "home": "Cheltenham",
-          "away": "Fleetwood Town",
-          "score": "4-2",
-          "homeYc": 2,
-          "awayYc": 3,
-          "totalYc": 5,
-          "reds": 0
-        },
-        {
-          "date": "2026-10-10",
-          "leagueCode": "E3",
-          "home": "Newport County",
-          "away": "Colchester",
-          "score": "1-0",
-          "homeYc": 0,
-          "awayYc": 3,
-          "totalYc": 3,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-26",
-          "leagueCode": "EC",
-          "home": "Kidderminster",
-          "away": "Yeovil",
-          "score": "0-1",
-          "homeYc": 2,
-          "awayYc": 1,
-          "totalYc": 3,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "E2",
-          "home": "Burton",
-          "away": "Mansfield",
-          "score": "2-2",
-          "homeYc": 1,
-          "awayYc": 5,
-          "totalYc": 6,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-01",
-          "leagueCode": "E3",
-          "home": "Crewe",
-          "away": "Walsall",
-          "score": "2-2",
-          "homeYc": 0,
-          "awayYc": 2,
-          "totalYc": 2,
-          "reds": 0
-        }
-      ]
-    },
-    {
-      "id": "m-russell",
-      "referee": "M Russell",
-      "primaryLeagueCode": "EC",
-      "primaryLeagueName": "نشنال لیگ انگلیس",
-      "leaguesList": [
-        "EC",
-        "E3",
-        "E2"
-      ],
-      "matchesCount": 10,
-      "totalYc10": 36,
-      "avgYc": 3.6,
-      "homeYc10": 16,
-      "awayYc10": 20,
-      "redCards10": 0,
-      "over35Count": 5,
-      "over45Count": 2,
-      "avgFouls": 26.3,
-      "foulsPerCard": 7.31,
-      "latestDate": "2026-12-08",
-      "oldestDate": "2026-05-02",
-      "last10": [
-        {
-          "date": "2026-12-08",
-          "leagueCode": "EC",
-          "home": "Aldershot",
-          "away": "Altrincham",
-          "score": "1-0",
-          "homeYc": 0,
-          "awayYc": 1,
-          "totalYc": 1,
-          "reds": 0
-        },
-        {
-          "date": "2026-12-01",
-          "leagueCode": "E3",
-          "home": "Newport County",
-          "away": "Walsall",
-          "score": "2-2",
-          "homeYc": 3,
-          "awayYc": 3,
-          "totalYc": 6,
-          "reds": 0
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "EC",
-          "home": "Worthing",
-          "away": "Harrogate",
-          "score": "2-1",
-          "homeYc": 2,
-          "awayYc": 2,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-10-27",
-          "leagueCode": "E2",
-          "home": "Luton",
-          "away": "Doncaster",
-          "score": "3-1",
-          "homeYc": 1,
-          "awayYc": 3,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-10-09",
-          "leagueCode": "EC",
-          "home": "Sutton",
-          "away": "Boreham Wood",
-          "score": "0-2",
-          "homeYc": 2,
-          "awayYc": 0,
-          "totalYc": 2,
-          "reds": 0
-        },
-        {
-          "date": "2026-10-03",
-          "leagueCode": "E3",
-          "home": "Crewe",
-          "away": "Bristol Rvs",
-          "score": "3-1",
-          "homeYc": 4,
-          "awayYc": 4,
-          "totalYc": 8,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-05",
-          "leagueCode": "EC",
-          "home": "Aldershot",
-          "away": "Halifax",
-          "score": "1-0",
-          "homeYc": 1,
-          "awayYc": 2,
-          "totalYc": 3,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-01",
-          "leagueCode": "E3",
-          "home": "Salford",
-          "away": "Newport County",
-          "score": "2-1",
-          "homeYc": 1,
-          "awayYc": 3,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-22",
-          "leagueCode": "E3",
-          "home": "Walsall",
-          "away": "Grimsby",
-          "score": "0-0",
-          "homeYc": 1,
-          "awayYc": 1,
-          "totalYc": 2,
-          "reds": 0
-        },
-        {
-          "date": "2026-05-02",
-          "leagueCode": "E2",
-          "home": "Stevenage",
-          "away": "Wigan",
-          "score": "1-0",
-          "homeYc": 1,
-          "awayYc": 1,
-          "totalYc": 2,
-          "reds": 0
-        }
-      ]
-    },
-    {
       "id": "g-laflin",
       "referee": "G Laflin",
       "primaryLeagueCode": "E3",
@@ -20274,6 +20140,141 @@
           "homeYc": 0,
           "awayYc": 3,
           "totalYc": 3,
+          "reds": 0
+        }
+      ]
+    },
+    {
+      "id": "m-russell",
+      "referee": "M Russell",
+      "primaryLeagueCode": "E3",
+      "primaryLeagueName": "لیگ ۲ انگلیس",
+      "leaguesList": [
+        "E3",
+        "EC",
+        "E2"
+      ],
+      "matchesCount": 10,
+      "totalYc10": 35,
+      "avgYc": 3.5,
+      "homeYc10": 15,
+      "awayYc10": 20,
+      "redCards10": 0,
+      "over35Count": 5,
+      "over45Count": 2,
+      "avgFouls": 25.2,
+      "foulsPerCard": 7.2,
+      "latestDate": "2026-12-15",
+      "oldestDate": "2026-08-22",
+      "last10": [
+        {
+          "date": "2026-12-15",
+          "leagueCode": "E3",
+          "home": "Colchester",
+          "away": "Port Vale",
+          "score": "2-1",
+          "homeYc": 0,
+          "awayYc": 1,
+          "totalYc": 1,
+          "reds": 0
+        },
+        {
+          "date": "2026-12-08",
+          "leagueCode": "EC",
+          "home": "Aldershot",
+          "away": "Altrincham",
+          "score": "1-0",
+          "homeYc": 0,
+          "awayYc": 1,
+          "totalYc": 1,
+          "reds": 0
+        },
+        {
+          "date": "2026-12-01",
+          "leagueCode": "E3",
+          "home": "Newport County",
+          "away": "Walsall",
+          "score": "2-2",
+          "homeYc": 3,
+          "awayYc": 3,
+          "totalYc": 6,
+          "reds": 0
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "EC",
+          "home": "Worthing",
+          "away": "Harrogate",
+          "score": "2-1",
+          "homeYc": 2,
+          "awayYc": 2,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-10-27",
+          "leagueCode": "E2",
+          "home": "Luton",
+          "away": "Doncaster",
+          "score": "3-1",
+          "homeYc": 1,
+          "awayYc": 3,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-10-09",
+          "leagueCode": "EC",
+          "home": "Sutton",
+          "away": "Boreham Wood",
+          "score": "0-2",
+          "homeYc": 2,
+          "awayYc": 0,
+          "totalYc": 2,
+          "reds": 0
+        },
+        {
+          "date": "2026-10-03",
+          "leagueCode": "E3",
+          "home": "Crewe",
+          "away": "Bristol Rvs",
+          "score": "3-1",
+          "homeYc": 4,
+          "awayYc": 4,
+          "totalYc": 8,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-05",
+          "leagueCode": "EC",
+          "home": "Aldershot",
+          "away": "Halifax",
+          "score": "1-0",
+          "homeYc": 1,
+          "awayYc": 2,
+          "totalYc": 3,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-01",
+          "leagueCode": "E3",
+          "home": "Salford",
+          "away": "Newport County",
+          "score": "2-1",
+          "homeYc": 1,
+          "awayYc": 3,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-22",
+          "leagueCode": "E3",
+          "home": "Walsall",
+          "away": "Grimsby",
+          "score": "0-0",
+          "homeYc": 1,
+          "awayYc": 1,
+          "totalYc": 2,
           "reds": 0
         }
       ]
@@ -22049,140 +22050,6 @@
       ]
     },
     {
-      "id": "a-hendry",
-      "referee": "A Hendry",
-      "primaryLeagueCode": "SC2",
-      "primaryLeagueName": "لیگ ۱ اسکاتلند",
-      "leaguesList": [
-        "SC2",
-        "SC3"
-      ],
-      "matchesCount": 10,
-      "totalYc10": 34,
-      "avgYc": 3.4,
-      "homeYc10": 15,
-      "awayYc10": 19,
-      "redCards10": 0,
-      "over35Count": 6,
-      "over45Count": 3,
-      "avgFouls": 24.9,
-      "foulsPerCard": 7.32,
-      "latestDate": "2026-12-12",
-      "oldestDate": "2026-04-25",
-      "last10": [
-        {
-          "date": "2026-12-12",
-          "leagueCode": "SC2",
-          "home": "East Kilbride",
-          "away": "East Fife",
-          "score": "3-0",
-          "homeYc": 2,
-          "awayYc": 0,
-          "totalYc": 2,
-          "reds": 0
-        },
-        {
-          "date": "2026-11-07",
-          "leagueCode": "SC2",
-          "home": "Alloa",
-          "away": "Airdrie Utd",
-          "score": "2-3",
-          "homeYc": 3,
-          "awayYc": 2,
-          "totalYc": 5,
-          "reds": 0
-        },
-        {
-          "date": "2026-10-17",
-          "leagueCode": "SC3",
-          "home": "Clyde",
-          "away": "Annan Athletic",
-          "score": "4-1",
-          "homeYc": 2,
-          "awayYc": 2,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "SC2",
-          "home": "Hamilton",
-          "away": "Queen of Sth",
-          "score": "4-1",
-          "homeYc": 1,
-          "awayYc": 1,
-          "totalYc": 2,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-05",
-          "leagueCode": "SC3",
-          "home": "Stirling",
-          "away": "Spartans",
-          "score": "0-2",
-          "homeYc": 2,
-          "awayYc": 2,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-22",
-          "leagueCode": "SC2",
-          "home": "Montrose",
-          "away": "East Kilbride",
-          "score": "3-0",
-          "homeYc": 3,
-          "awayYc": 2,
-          "totalYc": 5,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-15",
-          "leagueCode": "SC2",
-          "home": "Peterhead",
-          "away": "East Fife",
-          "score": "2-1",
-          "homeYc": 1,
-          "awayYc": 4,
-          "totalYc": 5,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-01",
-          "leagueCode": "SC2",
-          "home": "Montrose",
-          "away": "Hamilton",
-          "score": "0-5",
-          "homeYc": 0,
-          "awayYc": 0,
-          "totalYc": 0,
-          "reds": 0
-        },
-        {
-          "date": "2026-05-02",
-          "leagueCode": "SC3",
-          "home": "Elgin",
-          "away": "Stranraer",
-          "score": "0-1",
-          "homeYc": 1,
-          "awayYc": 2,
-          "totalYc": 3,
-          "reds": 0
-        },
-        {
-          "date": "2026-04-25",
-          "leagueCode": "SC2",
-          "home": "Queen of Sth",
-          "away": "Montrose",
-          "score": "2-2",
-          "homeYc": 0,
-          "awayYc": 4,
-          "totalYc": 4,
-          "reds": 0
-        }
-      ]
-    },
-    {
       "id": "joey-kooij",
       "referee": "Joey Kooij",
       "primaryLeagueCode": "N1",
@@ -23501,6 +23368,140 @@
       ]
     },
     {
+      "id": "a-hendry",
+      "referee": "A Hendry",
+      "primaryLeagueCode": "SC3",
+      "primaryLeagueName": "لیگ ۲ اسکاتلند",
+      "leaguesList": [
+        "SC3",
+        "SC2"
+      ],
+      "matchesCount": 10,
+      "totalYc10": 32,
+      "avgYc": 3.2,
+      "homeYc10": 15,
+      "awayYc10": 17,
+      "redCards10": 0,
+      "over35Count": 5,
+      "over45Count": 3,
+      "avgFouls": 23.3,
+      "foulsPerCard": 7.28,
+      "latestDate": "2026-12-15",
+      "oldestDate": "2026-05-02",
+      "last10": [
+        {
+          "date": "2026-12-15",
+          "leagueCode": "SC3",
+          "home": "Spartans",
+          "away": "Dumbarton",
+          "score": "3-2",
+          "homeYc": 0,
+          "awayYc": 2,
+          "totalYc": 2,
+          "reds": 0
+        },
+        {
+          "date": "2026-12-12",
+          "leagueCode": "SC2",
+          "home": "East Kilbride",
+          "away": "East Fife",
+          "score": "3-0",
+          "homeYc": 2,
+          "awayYc": 0,
+          "totalYc": 2,
+          "reds": 0
+        },
+        {
+          "date": "2026-11-07",
+          "leagueCode": "SC2",
+          "home": "Alloa",
+          "away": "Airdrie Utd",
+          "score": "2-3",
+          "homeYc": 3,
+          "awayYc": 2,
+          "totalYc": 5,
+          "reds": 0
+        },
+        {
+          "date": "2026-10-17",
+          "leagueCode": "SC3",
+          "home": "Clyde",
+          "away": "Annan Athletic",
+          "score": "4-1",
+          "homeYc": 2,
+          "awayYc": 2,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "SC2",
+          "home": "Hamilton",
+          "away": "Queen of Sth",
+          "score": "4-1",
+          "homeYc": 1,
+          "awayYc": 1,
+          "totalYc": 2,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-05",
+          "leagueCode": "SC3",
+          "home": "Stirling",
+          "away": "Spartans",
+          "score": "0-2",
+          "homeYc": 2,
+          "awayYc": 2,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-22",
+          "leagueCode": "SC2",
+          "home": "Montrose",
+          "away": "East Kilbride",
+          "score": "3-0",
+          "homeYc": 3,
+          "awayYc": 2,
+          "totalYc": 5,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-15",
+          "leagueCode": "SC2",
+          "home": "Peterhead",
+          "away": "East Fife",
+          "score": "2-1",
+          "homeYc": 1,
+          "awayYc": 4,
+          "totalYc": 5,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-01",
+          "leagueCode": "SC2",
+          "home": "Montrose",
+          "away": "Hamilton",
+          "score": "0-5",
+          "homeYc": 0,
+          "awayYc": 0,
+          "totalYc": 0,
+          "reds": 0
+        },
+        {
+          "date": "2026-05-02",
+          "leagueCode": "SC3",
+          "home": "Elgin",
+          "away": "Stranraer",
+          "score": "0-1",
+          "homeYc": 1,
+          "awayYc": 2,
+          "totalYc": 3,
+          "reds": 0
+        }
+      ]
+    },
+    {
       "id": "g-grainger",
       "referee": "G Grainger",
       "primaryLeagueCode": "SC2",
@@ -23730,6 +23731,141 @@
           "homeYc": 3,
           "awayYc": 2,
           "totalYc": 5,
+          "reds": 0
+        }
+      ]
+    },
+    {
+      "id": "a-chilowicz",
+      "referee": "A Chilowicz",
+      "primaryLeagueCode": "E2",
+      "primaryLeagueName": "لیگ ۱ انگلیس",
+      "leaguesList": [
+        "E2",
+        "E3",
+        "EC"
+      ],
+      "matchesCount": 10,
+      "totalYc10": 31,
+      "avgYc": 3.1,
+      "homeYc10": 16,
+      "awayYc10": 15,
+      "redCards10": 2,
+      "over35Count": 4,
+      "over45Count": 2,
+      "avgFouls": 21.8,
+      "foulsPerCard": 7.03,
+      "latestDate": "2026-12-15",
+      "oldestDate": "2026-08-15",
+      "last10": [
+        {
+          "date": "2026-12-15",
+          "leagueCode": "E2",
+          "home": "Peterboro",
+          "away": "Notts County",
+          "score": "1-4",
+          "homeYc": 1,
+          "awayYc": 2,
+          "totalYc": 3,
+          "reds": 0
+        },
+        {
+          "date": "2026-11-28",
+          "leagueCode": "E3",
+          "home": "Colchester",
+          "away": "York",
+          "score": "2-1",
+          "homeYc": 1,
+          "awayYc": 1,
+          "totalYc": 2,
+          "reds": 0
+        },
+        {
+          "date": "2026-10-27",
+          "leagueCode": "EC",
+          "home": "Woking",
+          "away": "Boreham Wood",
+          "score": "1-2",
+          "homeYc": 0,
+          "awayYc": 1,
+          "totalYc": 1,
+          "reds": 1
+        },
+        {
+          "date": "2026-10-20",
+          "leagueCode": "E2",
+          "home": "Bromley",
+          "away": "Leicester",
+          "score": "0-4",
+          "homeYc": 2,
+          "awayYc": 2,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-10-17",
+          "leagueCode": "E3",
+          "home": "Swindon",
+          "away": "Walsall",
+          "score": "1-1",
+          "homeYc": 1,
+          "awayYc": 0,
+          "totalYc": 1,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-26",
+          "leagueCode": "E3",
+          "home": "Fleetwood Town",
+          "away": "Rochdale",
+          "score": "1-2",
+          "homeYc": 1,
+          "awayYc": 0,
+          "totalYc": 1,
+          "reds": 1
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "E3",
+          "home": "Crewe",
+          "away": "Shrewsbury",
+          "score": "1-1",
+          "homeYc": 2,
+          "awayYc": 4,
+          "totalYc": 6,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "E2",
+          "home": "Notts County",
+          "away": "Bradford",
+          "score": "0-1",
+          "homeYc": 4,
+          "awayYc": 4,
+          "totalYc": 8,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-01",
+          "leagueCode": "E3",
+          "home": "Bristol Rvs",
+          "away": "Colchester",
+          "score": "2-0",
+          "homeYc": 3,
+          "awayYc": 1,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-15",
+          "leagueCode": "E2",
+          "home": "Cambridge",
+          "away": "Wigan",
+          "score": "3-2",
+          "homeYc": 1,
+          "awayYc": 0,
+          "totalYc": 1,
           "reds": 0
         }
       ]
@@ -24268,141 +24404,6 @@
           "homeYc": 0,
           "awayYc": 1,
           "totalYc": 1,
-          "reds": 0
-        }
-      ]
-    },
-    {
-      "id": "a-chilowicz",
-      "referee": "A Chilowicz",
-      "primaryLeagueCode": "E3",
-      "primaryLeagueName": "لیگ ۲ انگلیس",
-      "leaguesList": [
-        "E3",
-        "EC",
-        "E2"
-      ],
-      "matchesCount": 10,
-      "totalYc10": 30,
-      "avgYc": 3.0,
-      "homeYc10": 17,
-      "awayYc10": 13,
-      "redCards10": 2,
-      "over35Count": 4,
-      "over45Count": 2,
-      "avgFouls": 21.6,
-      "foulsPerCard": 7.2,
-      "latestDate": "2026-11-28",
-      "oldestDate": "2026-04-28",
-      "last10": [
-        {
-          "date": "2026-11-28",
-          "leagueCode": "E3",
-          "home": "Colchester",
-          "away": "York",
-          "score": "2-1",
-          "homeYc": 1,
-          "awayYc": 1,
-          "totalYc": 2,
-          "reds": 0
-        },
-        {
-          "date": "2026-10-27",
-          "leagueCode": "EC",
-          "home": "Woking",
-          "away": "Boreham Wood",
-          "score": "1-2",
-          "homeYc": 0,
-          "awayYc": 1,
-          "totalYc": 1,
-          "reds": 1
-        },
-        {
-          "date": "2026-10-20",
-          "leagueCode": "E2",
-          "home": "Bromley",
-          "away": "Leicester",
-          "score": "0-4",
-          "homeYc": 2,
-          "awayYc": 2,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-10-17",
-          "leagueCode": "E3",
-          "home": "Swindon",
-          "away": "Walsall",
-          "score": "1-1",
-          "homeYc": 1,
-          "awayYc": 0,
-          "totalYc": 1,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-26",
-          "leagueCode": "E3",
-          "home": "Fleetwood Town",
-          "away": "Rochdale",
-          "score": "1-2",
-          "homeYc": 1,
-          "awayYc": 0,
-          "totalYc": 1,
-          "reds": 1
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "E3",
-          "home": "Crewe",
-          "away": "Shrewsbury",
-          "score": "1-1",
-          "homeYc": 2,
-          "awayYc": 4,
-          "totalYc": 6,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "E2",
-          "home": "Notts County",
-          "away": "Bradford",
-          "score": "0-1",
-          "homeYc": 4,
-          "awayYc": 4,
-          "totalYc": 8,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-01",
-          "leagueCode": "E3",
-          "home": "Bristol Rvs",
-          "away": "Colchester",
-          "score": "2-0",
-          "homeYc": 3,
-          "awayYc": 1,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-15",
-          "leagueCode": "E2",
-          "home": "Cambridge",
-          "away": "Wigan",
-          "score": "3-2",
-          "homeYc": 1,
-          "awayYc": 0,
-          "totalYc": 1,
-          "reds": 0
-        },
-        {
-          "date": "2026-04-28",
-          "leagueCode": "E2",
-          "home": "Stockport",
-          "away": "Port Vale",
-          "score": "1-2",
-          "homeYc": 2,
-          "awayYc": 0,
-          "totalYc": 2,
           "reds": 0
         }
       ]
