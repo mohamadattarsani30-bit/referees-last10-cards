@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:23:39Z",
+  "updatedAt": "2026-12-27T00:20:46Z",
   "source": "football-data.co.uk + ESPN Public API",
   "windowSize": 10,
   "refereeCount": 345,
@@ -235,18 +235,18 @@
       "leaguesList": [
         "P1"
       ],
-      "matchesCount": 5,
-      "totalYc10": 31,
-      "avgYc": 6.2,
-      "homeYc10": 12,
-      "awayYc10": 19,
+      "matchesCount": 4,
+      "totalYc10": 25,
+      "avgYc": 6.25,
+      "homeYc10": 10,
+      "awayYc10": 15,
       "redCards10": 2,
-      "over35Count": 4,
-      "over45Count": 4,
+      "over35Count": 3,
+      "over45Count": 3,
       "avgFouls": 27.2,
-      "foulsPerCard": 4.39,
+      "foulsPerCard": 4.36,
       "latestDate": "2026-09-19",
-      "oldestDate": "2026-08-09",
+      "oldestDate": "2026-08-14",
       "last10": [
         {
           "date": "2026-09-19",
@@ -290,17 +290,6 @@
           "homeYc": 4,
           "awayYc": 4,
           "totalYc": 8,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-09",
-          "leagueCode": "P1",
-          "home": "Benfica",
-          "away": "Académico",
-          "score": "2-2",
-          "homeYc": 2,
-          "awayYc": 4,
-          "totalYc": 6,
           "reds": 0
         }
       ]
@@ -1135,62 +1124,6 @@
       ]
     },
     {
-      "id": "josé-armando-torres-bessa",
-      "referee": "José Armando Torres Bessa",
-      "primaryLeagueCode": "P1",
-      "primaryLeagueName": "لیگ برتر پرتغال",
-      "leaguesList": [
-        "P1"
-      ],
-      "matchesCount": 3,
-      "totalYc10": 17,
-      "avgYc": 5.67,
-      "homeYc10": 10,
-      "awayYc10": 7,
-      "redCards10": 1,
-      "over35Count": 3,
-      "over45Count": 3,
-      "avgFouls": 26.7,
-      "foulsPerCard": 4.71,
-      "latestDate": "2026-09-12",
-      "oldestDate": "2026-08-09",
-      "last10": [
-        {
-          "date": "2026-09-12",
-          "leagueCode": "P1",
-          "home": "Casa Pia",
-          "away": "FC Porto",
-          "score": "1-4",
-          "homeYc": 4,
-          "awayYc": 1,
-          "totalYc": 5,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-15",
-          "leagueCode": "P1",
-          "home": "Alverca",
-          "away": "Estrela",
-          "score": "2-2",
-          "homeYc": 2,
-          "awayYc": 4,
-          "totalYc": 6,
-          "reds": 1
-        },
-        {
-          "date": "2026-08-09",
-          "leagueCode": "P1",
-          "home": "Moreirense",
-          "away": "Braga",
-          "score": "2-2",
-          "homeYc": 4,
-          "awayYc": 2,
-          "totalYc": 6,
-          "reds": 0
-        }
-      ]
-    },
-    {
       "id": "j-brooks",
       "referee": "J Brooks",
       "primaryLeagueCode": "E0",
@@ -1701,6 +1634,51 @@
           "awayYc": 2,
           "totalYc": 6,
           "reds": 0
+        }
+      ]
+    },
+    {
+      "id": "josé-armando-torres-bessa",
+      "referee": "José Armando Torres Bessa",
+      "primaryLeagueCode": "P1",
+      "primaryLeagueName": "لیگ برتر پرتغال",
+      "leaguesList": [
+        "P1"
+      ],
+      "matchesCount": 2,
+      "totalYc10": 11,
+      "avgYc": 5.5,
+      "homeYc10": 6,
+      "awayYc10": 5,
+      "redCards10": 1,
+      "over35Count": 2,
+      "over45Count": 2,
+      "avgFouls": 22.5,
+      "foulsPerCard": 4.09,
+      "latestDate": "2026-09-12",
+      "oldestDate": "2026-08-15",
+      "last10": [
+        {
+          "date": "2026-09-12",
+          "leagueCode": "P1",
+          "home": "Casa Pia",
+          "away": "FC Porto",
+          "score": "1-4",
+          "homeYc": 4,
+          "awayYc": 1,
+          "totalYc": 5,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-15",
+          "leagueCode": "P1",
+          "home": "Alverca",
+          "away": "Estrela",
+          "score": "2-2",
+          "homeYc": 2,
+          "awayYc": 4,
+          "totalYc": 6,
+          "reds": 1
         }
       ]
     },
@@ -7730,6 +7708,74 @@
       ]
     },
     {
+      "id": "luís-godinho",
+      "referee": "Luís Godinho",
+      "primaryLeagueCode": "P1",
+      "primaryLeagueName": "لیگ برتر پرتغال",
+      "leaguesList": [
+        "P1",
+        "UCL"
+      ],
+      "matchesCount": 4,
+      "totalYc10": 18,
+      "avgYc": 4.5,
+      "homeYc10": 5,
+      "awayYc10": 13,
+      "redCards10": 1,
+      "over35Count": 3,
+      "over45Count": 2,
+      "avgFouls": 26.2,
+      "foulsPerCard": 5.83,
+      "latestDate": "2026-09-13",
+      "oldestDate": "2026-08-30",
+      "last10": [
+        {
+          "date": "2026-09-13",
+          "leagueCode": "P1",
+          "home": "FC Famalicao",
+          "away": "Sporting",
+          "score": "1-1",
+          "homeYc": 2,
+          "awayYc": 4,
+          "totalYc": 6,
+          "reds": 1
+        },
+        {
+          "date": "2026-09-08",
+          "leagueCode": "UCL",
+          "home": "AEK Athens",
+          "away": "LASK Linz",
+          "score": "1-0",
+          "homeYc": 1,
+          "awayYc": 2,
+          "totalYc": 3,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-05",
+          "leagueCode": "P1",
+          "home": "Alverca",
+          "away": "Braga",
+          "score": "1-2",
+          "homeYc": 1,
+          "awayYc": 4,
+          "totalYc": 5,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-30",
+          "leagueCode": "P1",
+          "home": "Casa Pia",
+          "away": "Moreirense",
+          "score": "0-1",
+          "homeYc": 1,
+          "awayYc": 3,
+          "totalYc": 4,
+          "reds": 0
+        }
+      ]
+    },
+    {
       "id": "atilla-karaoglan",
       "referee": "Atilla Karaoglan",
       "primaryLeagueCode": "T1",
@@ -8889,85 +8935,6 @@
           "score": "0-0",
           "homeYc": 1,
           "awayYc": 3,
-          "totalYc": 4,
-          "reds": 0
-        }
-      ]
-    },
-    {
-      "id": "luís-godinho",
-      "referee": "Luís Godinho",
-      "primaryLeagueCode": "P1",
-      "primaryLeagueName": "لیگ برتر پرتغال",
-      "leaguesList": [
-        "P1",
-        "UCL"
-      ],
-      "matchesCount": 5,
-      "totalYc10": 22,
-      "avgYc": 4.4,
-      "homeYc10": 5,
-      "awayYc10": 17,
-      "redCards10": 1,
-      "over35Count": 4,
-      "over45Count": 2,
-      "avgFouls": 25.6,
-      "foulsPerCard": 5.82,
-      "latestDate": "2026-09-13",
-      "oldestDate": "2026-08-09",
-      "last10": [
-        {
-          "date": "2026-09-13",
-          "leagueCode": "P1",
-          "home": "FC Famalicao",
-          "away": "Sporting",
-          "score": "1-1",
-          "homeYc": 2,
-          "awayYc": 4,
-          "totalYc": 6,
-          "reds": 1
-        },
-        {
-          "date": "2026-09-08",
-          "leagueCode": "UCL",
-          "home": "AEK Athens",
-          "away": "LASK Linz",
-          "score": "1-0",
-          "homeYc": 1,
-          "awayYc": 2,
-          "totalYc": 3,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-05",
-          "leagueCode": "P1",
-          "home": "Alverca",
-          "away": "Braga",
-          "score": "1-2",
-          "homeYc": 1,
-          "awayYc": 4,
-          "totalYc": 5,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-30",
-          "leagueCode": "P1",
-          "home": "Casa Pia",
-          "away": "Moreirense",
-          "score": "0-1",
-          "homeYc": 1,
-          "awayYc": 3,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-09",
-          "leagueCode": "P1",
-          "home": "FC Porto",
-          "away": "Alverca",
-          "score": "2-0",
-          "homeYc": 0,
-          "awayYc": 4,
           "totalYc": 4,
           "reds": 0
         }
@@ -13999,18 +13966,18 @@
       "leaguesList": [
         "N1"
       ],
-      "matchesCount": 5,
-      "totalYc10": 20,
+      "matchesCount": 4,
+      "totalYc10": 16,
       "avgYc": 4.0,
-      "homeYc10": 10,
-      "awayYc10": 10,
+      "homeYc10": 7,
+      "awayYc10": 9,
       "redCards10": 0,
-      "over35Count": 2,
+      "over35Count": 1,
       "over45Count": 1,
-      "avgFouls": 21.0,
-      "foulsPerCard": 5.25,
+      "avgFouls": 21.5,
+      "foulsPerCard": 5.38,
       "latestDate": "2026-09-20",
-      "oldestDate": "2026-08-09",
+      "oldestDate": "2026-08-23",
       "last10": [
         {
           "date": "2026-09-20",
@@ -14055,95 +14022,6 @@
           "awayYc": 2,
           "totalYc": 3,
           "reds": 0
-        },
-        {
-          "date": "2026-08-09",
-          "leagueCode": "N1",
-          "home": "Sparta",
-          "away": "Feyenoord",
-          "score": "0-1",
-          "homeYc": 3,
-          "awayYc": 1,
-          "totalYc": 4,
-          "reds": 0
-        }
-      ]
-    },
-    {
-      "id": "gustavo-correia",
-      "referee": "Gustavo Correia",
-      "primaryLeagueCode": "P1",
-      "primaryLeagueName": "لیگ برتر پرتغال",
-      "leaguesList": [
-        "P1"
-      ],
-      "matchesCount": 5,
-      "totalYc10": 20,
-      "avgYc": 4.0,
-      "homeYc10": 8,
-      "awayYc10": 12,
-      "redCards10": 2,
-      "over35Count": 4,
-      "over45Count": 1,
-      "avgFouls": 22.2,
-      "foulsPerCard": 5.55,
-      "latestDate": "2026-09-19",
-      "oldestDate": "2026-08-09",
-      "last10": [
-        {
-          "date": "2026-09-19",
-          "leagueCode": "P1",
-          "home": "Nacional",
-          "away": "FC Famalicao",
-          "score": "0-4",
-          "homeYc": 1,
-          "awayYc": 3,
-          "totalYc": 4,
-          "reds": 1
-        },
-        {
-          "date": "2026-09-14",
-          "leagueCode": "P1",
-          "home": "Rio Ave",
-          "away": "Estrela",
-          "score": "3-3",
-          "homeYc": 2,
-          "awayYc": 3,
-          "totalYc": 5,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-06",
-          "leagueCode": "P1",
-          "home": "Vitória ",
-          "away": "Casa Pia",
-          "score": "0-0",
-          "homeYc": 2,
-          "awayYc": 2,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-29",
-          "leagueCode": "P1",
-          "home": "Arouca",
-          "away": "Maritimo",
-          "score": "2-1",
-          "homeYc": 2,
-          "awayYc": 1,
-          "totalYc": 3,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-09",
-          "leagueCode": "P1",
-          "home": "Gil Vicente",
-          "away": "Rio Ave",
-          "score": "1-0",
-          "homeYc": 1,
-          "awayYc": 3,
-          "totalYc": 4,
-          "reds": 1
         }
       ]
     },
@@ -14210,6 +14088,73 @@
           "homeYc": 0,
           "awayYc": 1,
           "totalYc": 1,
+          "reds": 0
+        }
+      ]
+    },
+    {
+      "id": "gustavo-correia",
+      "referee": "Gustavo Correia",
+      "primaryLeagueCode": "P1",
+      "primaryLeagueName": "لیگ برتر پرتغال",
+      "leaguesList": [
+        "P1"
+      ],
+      "matchesCount": 4,
+      "totalYc10": 16,
+      "avgYc": 4.0,
+      "homeYc10": 7,
+      "awayYc10": 9,
+      "redCards10": 1,
+      "over35Count": 3,
+      "over45Count": 1,
+      "avgFouls": 22.0,
+      "foulsPerCard": 5.5,
+      "latestDate": "2026-09-19",
+      "oldestDate": "2026-08-29",
+      "last10": [
+        {
+          "date": "2026-09-19",
+          "leagueCode": "P1",
+          "home": "Nacional",
+          "away": "FC Famalicao",
+          "score": "0-4",
+          "homeYc": 1,
+          "awayYc": 3,
+          "totalYc": 4,
+          "reds": 1
+        },
+        {
+          "date": "2026-09-14",
+          "leagueCode": "P1",
+          "home": "Rio Ave",
+          "away": "Estrela",
+          "score": "3-3",
+          "homeYc": 2,
+          "awayYc": 3,
+          "totalYc": 5,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-06",
+          "leagueCode": "P1",
+          "home": "Vitória ",
+          "away": "Casa Pia",
+          "score": "0-0",
+          "homeYc": 2,
+          "awayYc": 2,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-29",
+          "leagueCode": "P1",
+          "home": "Arouca",
+          "away": "Maritimo",
+          "score": "2-1",
+          "homeYc": 2,
+          "awayYc": 1,
+          "totalYc": 3,
           "reds": 0
         }
       ]
@@ -17062,6 +17007,73 @@
           "homeYc": 2,
           "awayYc": 2,
           "totalYc": 4,
+          "reds": 0
+        }
+      ]
+    },
+    {
+      "id": "joey-kooij",
+      "referee": "Joey Kooij",
+      "primaryLeagueCode": "N1",
+      "primaryLeagueName": "اردیویژه هلند",
+      "leaguesList": [
+        "N1"
+      ],
+      "matchesCount": 4,
+      "totalYc10": 15,
+      "avgYc": 3.75,
+      "homeYc10": 6,
+      "awayYc10": 9,
+      "redCards10": 1,
+      "over35Count": 3,
+      "over45Count": 1,
+      "avgFouls": 25.2,
+      "foulsPerCard": 6.73,
+      "latestDate": "2026-09-20",
+      "oldestDate": "2026-08-16",
+      "last10": [
+        {
+          "date": "2026-09-20",
+          "leagueCode": "N1",
+          "home": "Feyenoord",
+          "away": "FC Utrecht",
+          "score": "5-0",
+          "homeYc": 2,
+          "awayYc": 2,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-06",
+          "leagueCode": "N1",
+          "home": "Telstar",
+          "away": "Cambuur",
+          "score": "2-2",
+          "homeYc": 3,
+          "awayYc": 4,
+          "totalYc": 7,
+          "reds": 1
+        },
+        {
+          "date": "2026-08-29",
+          "leagueCode": "N1",
+          "home": "PEC Zwolle",
+          "away": "NEC",
+          "score": "1-3",
+          "homeYc": 1,
+          "awayYc": 3,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-16",
+          "leagueCode": "N1",
+          "home": "Feyenoord",
+          "away": "Go Ahead Eagles",
+          "score": "2-2",
+          "homeYc": 0,
+          "awayYc": 0,
+          "totalYc": 0,
           "reds": 0
         }
       ]
@@ -21982,84 +21994,6 @@
       ]
     },
     {
-      "id": "joey-kooij",
-      "referee": "Joey Kooij",
-      "primaryLeagueCode": "N1",
-      "primaryLeagueName": "اردیویژه هلند",
-      "leaguesList": [
-        "N1"
-      ],
-      "matchesCount": 5,
-      "totalYc10": 17,
-      "avgYc": 3.4,
-      "homeYc10": 6,
-      "awayYc10": 11,
-      "redCards10": 1,
-      "over35Count": 3,
-      "over45Count": 1,
-      "avgFouls": 26.0,
-      "foulsPerCard": 7.65,
-      "latestDate": "2026-09-20",
-      "oldestDate": "2026-08-09",
-      "last10": [
-        {
-          "date": "2026-09-20",
-          "leagueCode": "N1",
-          "home": "Feyenoord",
-          "away": "FC Utrecht",
-          "score": "5-0",
-          "homeYc": 2,
-          "awayYc": 2,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-06",
-          "leagueCode": "N1",
-          "home": "Telstar",
-          "away": "Cambuur",
-          "score": "2-2",
-          "homeYc": 3,
-          "awayYc": 4,
-          "totalYc": 7,
-          "reds": 1
-        },
-        {
-          "date": "2026-08-29",
-          "leagueCode": "N1",
-          "home": "PEC Zwolle",
-          "away": "NEC",
-          "score": "1-3",
-          "homeYc": 1,
-          "awayYc": 3,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-16",
-          "leagueCode": "N1",
-          "home": "Feyenoord",
-          "away": "Go Ahead Eagles",
-          "score": "2-2",
-          "homeYc": 0,
-          "awayYc": 0,
-          "totalYc": 0,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-09",
-          "leagueCode": "N1",
-          "home": "FC Groningen",
-          "away": "FC Utrecht",
-          "score": "2-1",
-          "homeYc": 0,
-          "awayYc": 2,
-          "totalYc": 2,
-          "reds": 0
-        }
-      ]
-    },
-    {
       "id": "jerome-brisard",
       "referee": "Jerome Brisard",
       "primaryLeagueCode": "F1",
@@ -26335,73 +26269,6 @@
       ]
     },
     {
-      "id": "jannick-van-der-laan",
-      "referee": "Jannick Van Der Laan",
-      "primaryLeagueCode": "N1",
-      "primaryLeagueName": "اردیویژه هلند",
-      "leaguesList": [
-        "N1"
-      ],
-      "matchesCount": 4,
-      "totalYc10": 11,
-      "avgYc": 2.75,
-      "homeYc10": 4,
-      "awayYc10": 7,
-      "redCards10": 1,
-      "over35Count": 2,
-      "over45Count": 0,
-      "avgFouls": 18.8,
-      "foulsPerCard": 6.82,
-      "latestDate": "2026-09-19",
-      "oldestDate": "2026-08-09",
-      "last10": [
-        {
-          "date": "2026-09-19",
-          "leagueCode": "N1",
-          "home": "Ajax",
-          "away": "Excelsior",
-          "score": "2-2",
-          "homeYc": 1,
-          "awayYc": 2,
-          "totalYc": 3,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "N1",
-          "home": "FC Twente",
-          "away": "ADO Den Haag",
-          "score": "2-0",
-          "homeYc": 1,
-          "awayYc": 3,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-30",
-          "leagueCode": "N1",
-          "home": "Willem II",
-          "away": "Heerenveen",
-          "score": "2-2",
-          "homeYc": 0,
-          "awayYc": 0,
-          "totalYc": 0,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-09",
-          "leagueCode": "N1",
-          "home": "PEC Zwolle",
-          "away": "Ajax",
-          "score": "0-2",
-          "homeYc": 2,
-          "awayYc": 2,
-          "totalYc": 4,
-          "reds": 1
-        }
-      ]
-    },
-    {
       "id": "danny-makkelie",
       "referee": "Danny Makkelie",
       "primaryLeagueCode": "N1",
@@ -28870,6 +28737,62 @@
       ]
     },
     {
+      "id": "jannick-van-der-laan",
+      "referee": "Jannick Van Der Laan",
+      "primaryLeagueCode": "N1",
+      "primaryLeagueName": "اردیویژه هلند",
+      "leaguesList": [
+        "N1"
+      ],
+      "matchesCount": 3,
+      "totalYc10": 7,
+      "avgYc": 2.33,
+      "homeYc10": 2,
+      "awayYc10": 5,
+      "redCards10": 0,
+      "over35Count": 1,
+      "over45Count": 0,
+      "avgFouls": 17.7,
+      "foulsPerCard": 7.57,
+      "latestDate": "2026-09-19",
+      "oldestDate": "2026-08-30",
+      "last10": [
+        {
+          "date": "2026-09-19",
+          "leagueCode": "N1",
+          "home": "Ajax",
+          "away": "Excelsior",
+          "score": "2-2",
+          "homeYc": 1,
+          "awayYc": 2,
+          "totalYc": 3,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "N1",
+          "home": "FC Twente",
+          "away": "ADO Den Haag",
+          "score": "2-0",
+          "homeYc": 1,
+          "awayYc": 3,
+          "totalYc": 4,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-30",
+          "leagueCode": "N1",
+          "home": "Willem II",
+          "away": "Heerenveen",
+          "score": "2-2",
+          "homeYc": 0,
+          "awayYc": 0,
+          "totalYc": 0,
+          "reds": 0
+        }
+      ]
+    },
+    {
       "id": "francisco-josé-hernández-maeso",
       "referee": "Francisco José Hernández Maeso",
       "primaryLeagueCode": "SP1",
@@ -29470,51 +29393,6 @@
           "homeYc": 0,
           "awayYc": 2,
           "totalYc": 2,
-          "reds": 0
-        }
-      ]
-    },
-    {
-      "id": "marc-nagtegaal",
-      "referee": "Marc Nagtegaal",
-      "primaryLeagueCode": "N1",
-      "primaryLeagueName": "اردیویژه هلند",
-      "leaguesList": [
-        "N1"
-      ],
-      "matchesCount": 2,
-      "totalYc10": 4,
-      "avgYc": 2.0,
-      "homeYc10": 3,
-      "awayYc10": 1,
-      "redCards10": 0,
-      "over35Count": 0,
-      "over45Count": 0,
-      "avgFouls": 13.0,
-      "foulsPerCard": 6.5,
-      "latestDate": "2026-08-15",
-      "oldestDate": "2026-08-09",
-      "last10": [
-        {
-          "date": "2026-08-15",
-          "leagueCode": "N1",
-          "home": "Excelsior",
-          "away": "PSV",
-          "score": "1-2",
-          "homeYc": 1,
-          "awayYc": 0,
-          "totalYc": 1,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-09",
-          "leagueCode": "N1",
-          "home": "Heerenveen",
-          "away": "FC Twente",
-          "score": "1-0",
-          "homeYc": 2,
-          "awayYc": 1,
-          "totalYc": 3,
           "reds": 0
         }
       ]
@@ -30605,6 +30483,40 @@
           "home": "Monza",
           "away": "Udinese",
           "score": "2-3",
+          "homeYc": 1,
+          "awayYc": 0,
+          "totalYc": 1,
+          "reds": 0
+        }
+      ]
+    },
+    {
+      "id": "marc-nagtegaal",
+      "referee": "Marc Nagtegaal",
+      "primaryLeagueCode": "N1",
+      "primaryLeagueName": "اردیویژه هلند",
+      "leaguesList": [
+        "N1"
+      ],
+      "matchesCount": 1,
+      "totalYc10": 1,
+      "avgYc": 1.0,
+      "homeYc10": 1,
+      "awayYc10": 0,
+      "redCards10": 0,
+      "over35Count": 0,
+      "over45Count": 0,
+      "avgFouls": 12.0,
+      "foulsPerCard": 12.0,
+      "latestDate": "2026-08-15",
+      "oldestDate": "2026-08-15",
+      "last10": [
+        {
+          "date": "2026-08-15",
+          "leagueCode": "N1",
+          "home": "Excelsior",
+          "away": "PSV",
+          "score": "1-2",
           "homeYc": 1,
           "awayYc": 0,
           "totalYc": 1,
