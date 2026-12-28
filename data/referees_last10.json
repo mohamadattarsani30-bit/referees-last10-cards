@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:21:59Z",
+  "updatedAt": "2026-12-28T00:24:32Z",
   "source": "football-data.co.uk + ESPN Public API",
   "windowSize": 10,
   "refereeCount": 345,
@@ -28275,51 +28275,6 @@
       ]
     },
     {
-      "id": "hélder-carvalho",
-      "referee": "Hélder Carvalho",
-      "primaryLeagueCode": "P1",
-      "primaryLeagueName": "لیگ برتر پرتغال",
-      "leaguesList": [
-        "P1"
-      ],
-      "matchesCount": 2,
-      "totalYc10": 5,
-      "avgYc": 2.5,
-      "homeYc10": 2,
-      "awayYc10": 3,
-      "redCards10": 0,
-      "over35Count": 1,
-      "over45Count": 0,
-      "avgFouls": 27.5,
-      "foulsPerCard": 11.0,
-      "latestDate": "2026-08-31",
-      "oldestDate": "2026-08-10",
-      "last10": [
-        {
-          "date": "2026-08-31",
-          "leagueCode": "P1",
-          "home": "Benfica",
-          "away": "Estoril",
-          "score": "2-1",
-          "homeYc": 0,
-          "awayYc": 1,
-          "totalYc": 1,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-10",
-          "leagueCode": "P1",
-          "home": "Santa Clara",
-          "away": "Nacional",
-          "score": "2-2",
-          "homeYc": 2,
-          "awayYc": 2,
-          "totalYc": 4,
-          "reds": 0
-        }
-      ]
-    },
-    {
       "id": "i-searle",
       "referee": "I Searle",
       "primaryLeagueCode": "E2",
@@ -30540,6 +30495,40 @@
           "score": "1-2",
           "homeYc": 1,
           "awayYc": 0,
+          "totalYc": 1,
+          "reds": 0
+        }
+      ]
+    },
+    {
+      "id": "hélder-carvalho",
+      "referee": "Hélder Carvalho",
+      "primaryLeagueCode": "P1",
+      "primaryLeagueName": "لیگ برتر پرتغال",
+      "leaguesList": [
+        "P1"
+      ],
+      "matchesCount": 1,
+      "totalYc10": 1,
+      "avgYc": 1.0,
+      "homeYc10": 0,
+      "awayYc10": 1,
+      "redCards10": 0,
+      "over35Count": 0,
+      "over45Count": 0,
+      "avgFouls": 26.0,
+      "foulsPerCard": 26.0,
+      "latestDate": "2026-08-31",
+      "oldestDate": "2026-08-31",
+      "last10": [
+        {
+          "date": "2026-08-31",
+          "leagueCode": "P1",
+          "home": "Benfica",
+          "away": "Estoril",
+          "score": "2-1",
+          "homeYc": 0,
+          "awayYc": 1,
           "totalYc": 1,
           "reds": 0
         }
