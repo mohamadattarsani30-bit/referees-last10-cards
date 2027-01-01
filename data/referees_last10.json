@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:32:46Z",
+  "updatedAt": "2027-01-01T00:25:14Z",
   "source": "football-data.co.uk + ESPN Public API",
   "windowSize": 10,
   "refereeCount": 346,
@@ -223,73 +223,6 @@
           "homeYc": 3,
           "awayYc": 4,
           "totalYc": 7,
-          "reds": 0
-        }
-      ]
-    },
-    {
-      "id": "david-silva",
-      "referee": "David Silva",
-      "primaryLeagueCode": "P1",
-      "primaryLeagueName": "لیگ برتر پرتغال",
-      "leaguesList": [
-        "P1"
-      ],
-      "matchesCount": 4,
-      "totalYc10": 25,
-      "avgYc": 6.25,
-      "homeYc10": 10,
-      "awayYc10": 15,
-      "redCards10": 2,
-      "over35Count": 3,
-      "over45Count": 3,
-      "avgFouls": 27.2,
-      "foulsPerCard": 4.36,
-      "latestDate": "2026-09-19",
-      "oldestDate": "2026-08-14",
-      "last10": [
-        {
-          "date": "2026-09-19",
-          "leagueCode": "P1",
-          "home": "Sporting",
-          "away": "Arouca",
-          "score": "2-2",
-          "homeYc": 4,
-          "awayYc": 5,
-          "totalYc": 9,
-          "reds": 1
-        },
-        {
-          "date": "2026-09-14",
-          "leagueCode": "P1",
-          "home": "Braga",
-          "away": "Estoril",
-          "score": "1-0",
-          "homeYc": 0,
-          "awayYc": 2,
-          "totalYc": 2,
-          "reds": 1
-        },
-        {
-          "date": "2026-08-30",
-          "leagueCode": "P1",
-          "home": "FC Famalicao",
-          "away": "Gil Vicente",
-          "score": "0-0",
-          "homeYc": 2,
-          "awayYc": 4,
-          "totalYc": 6,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-14",
-          "leagueCode": "P1",
-          "home": "Sporting",
-          "away": "Vitória ",
-          "score": "3-2",
-          "homeYc": 4,
-          "awayYc": 4,
-          "totalYc": 8,
           "reds": 0
         }
       ]
@@ -1154,6 +1087,62 @@
           "homeYc": 3,
           "awayYc": 4,
           "totalYc": 7,
+          "reds": 0
+        }
+      ]
+    },
+    {
+      "id": "david-silva",
+      "referee": "David Silva",
+      "primaryLeagueCode": "P1",
+      "primaryLeagueName": "لیگ برتر پرتغال",
+      "leaguesList": [
+        "P1"
+      ],
+      "matchesCount": 3,
+      "totalYc10": 17,
+      "avgYc": 5.67,
+      "homeYc10": 6,
+      "awayYc10": 11,
+      "redCards10": 2,
+      "over35Count": 2,
+      "over45Count": 2,
+      "avgFouls": 25.3,
+      "foulsPerCard": 4.47,
+      "latestDate": "2026-09-19",
+      "oldestDate": "2026-08-30",
+      "last10": [
+        {
+          "date": "2026-09-19",
+          "leagueCode": "P1",
+          "home": "Sporting",
+          "away": "Arouca",
+          "score": "2-2",
+          "homeYc": 4,
+          "awayYc": 5,
+          "totalYc": 9,
+          "reds": 1
+        },
+        {
+          "date": "2026-09-14",
+          "leagueCode": "P1",
+          "home": "Braga",
+          "away": "Estoril",
+          "score": "1-0",
+          "homeYc": 0,
+          "awayYc": 2,
+          "totalYc": 2,
+          "reds": 1
+        },
+        {
+          "date": "2026-08-30",
+          "leagueCode": "P1",
+          "home": "FC Famalicao",
+          "away": "Gil Vicente",
+          "score": "0-0",
+          "homeYc": 2,
+          "awayYc": 4,
+          "totalYc": 6,
           "reds": 0
         }
       ]
@@ -14627,6 +14616,62 @@
       ]
     },
     {
+      "id": "ingmar-oostrom",
+      "referee": "Ingmar Oostrom",
+      "primaryLeagueCode": "N1",
+      "primaryLeagueName": "اردیویژه هلند",
+      "leaguesList": [
+        "N1"
+      ],
+      "matchesCount": 3,
+      "totalYc10": 12,
+      "avgYc": 4.0,
+      "homeYc10": 4,
+      "awayYc10": 8,
+      "redCards10": 0,
+      "over35Count": 2,
+      "over45Count": 1,
+      "avgFouls": 29.0,
+      "foulsPerCard": 7.25,
+      "latestDate": "2026-09-19",
+      "oldestDate": "2026-09-06",
+      "last10": [
+        {
+          "date": "2026-09-19",
+          "leagueCode": "N1",
+          "home": "Sparta",
+          "away": "Heerenveen",
+          "score": "0-4",
+          "homeYc": 2,
+          "awayYc": 0,
+          "totalYc": 2,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "N1",
+          "home": "Cambuur",
+          "away": "NEC",
+          "score": "3-0",
+          "homeYc": 2,
+          "awayYc": 4,
+          "totalYc": 6,
+          "reds": 0
+        },
+        {
+          "date": "2026-09-06",
+          "leagueCode": "N1",
+          "home": "ADO Den Haag",
+          "away": "Fortuna",
+          "score": "2-3",
+          "homeYc": 0,
+          "awayYc": 4,
+          "totalYc": 4,
+          "reds": 0
+        }
+      ]
+    },
+    {
       "id": "carlos-macedo",
       "referee": "Carlos Macedo",
       "primaryLeagueCode": "P1",
@@ -18874,6 +18919,62 @@
       ]
     },
     {
+      "id": "batuhan-kolak",
+      "referee": "Batuhan Kolak",
+      "primaryLeagueCode": "T1",
+      "primaryLeagueName": "سوپرلیگ ترکیه",
+      "leaguesList": [
+        "T1"
+      ],
+      "matchesCount": 3,
+      "totalYc10": 11,
+      "avgYc": 3.67,
+      "homeYc10": 6,
+      "awayYc10": 5,
+      "redCards10": 1,
+      "over35Count": 1,
+      "over45Count": 1,
+      "avgFouls": 29.0,
+      "foulsPerCard": 7.91,
+      "latestDate": "2026-09-19",
+      "oldestDate": "2026-08-23",
+      "last10": [
+        {
+          "date": "2026-09-19",
+          "leagueCode": "T1",
+          "home": "Trabzonspor",
+          "away": "Galatasaray",
+          "score": "4-0",
+          "homeYc": 4,
+          "awayYc": 1,
+          "totalYc": 5,
+          "reds": 1
+        },
+        {
+          "date": "2026-08-29",
+          "leagueCode": "T1",
+          "home": "Gaziantep",
+          "away": "Caykur Rizespor",
+          "score": "1-2",
+          "homeYc": 1,
+          "awayYc": 2,
+          "totalYc": 3,
+          "reds": 0
+        },
+        {
+          "date": "2026-08-23",
+          "leagueCode": "T1",
+          "home": "Goztepe",
+          "away": "Genclerbirli",
+          "score": "0-1",
+          "homeYc": 1,
+          "awayYc": 2,
+          "totalYc": 3,
+          "reds": 0
+        }
+      ]
+    },
+    {
       "id": "r-jones",
       "referee": "R Jones",
       "primaryLeagueCode": "E0",
@@ -20817,73 +20918,6 @@
           "homeYc": 3,
           "awayYc": 3,
           "totalYc": 6,
-          "reds": 0
-        }
-      ]
-    },
-    {
-      "id": "ingmar-oostrom",
-      "referee": "Ingmar Oostrom",
-      "primaryLeagueCode": "N1",
-      "primaryLeagueName": "اردیویژه هلند",
-      "leaguesList": [
-        "N1"
-      ],
-      "matchesCount": 4,
-      "totalYc10": 14,
-      "avgYc": 3.5,
-      "homeYc10": 5,
-      "awayYc10": 9,
-      "redCards10": 0,
-      "over35Count": 2,
-      "over45Count": 1,
-      "avgFouls": 29.2,
-      "foulsPerCard": 8.36,
-      "latestDate": "2026-09-19",
-      "oldestDate": "2026-08-14",
-      "last10": [
-        {
-          "date": "2026-09-19",
-          "leagueCode": "N1",
-          "home": "Sparta",
-          "away": "Heerenveen",
-          "score": "0-4",
-          "homeYc": 2,
-          "awayYc": 0,
-          "totalYc": 2,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "N1",
-          "home": "Cambuur",
-          "away": "NEC",
-          "score": "3-0",
-          "homeYc": 2,
-          "awayYc": 4,
-          "totalYc": 6,
-          "reds": 0
-        },
-        {
-          "date": "2026-09-06",
-          "leagueCode": "N1",
-          "home": "ADO Den Haag",
-          "away": "Fortuna",
-          "score": "2-3",
-          "homeYc": 0,
-          "awayYc": 4,
-          "totalYc": 4,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-14",
-          "leagueCode": "N1",
-          "home": "Telstar",
-          "away": "Sparta",
-          "score": "1-3",
-          "homeYc": 1,
-          "awayYc": 1,
-          "totalYc": 2,
           "reds": 0
         }
       ]
@@ -25038,73 +25072,6 @@
           "awayYc": 2,
           "totalYc": 3,
           "reds": 0
-        }
-      ]
-    },
-    {
-      "id": "batuhan-kolak",
-      "referee": "Batuhan Kolak",
-      "primaryLeagueCode": "T1",
-      "primaryLeagueName": "سوپرلیگ ترکیه",
-      "leaguesList": [
-        "T1"
-      ],
-      "matchesCount": 4,
-      "totalYc10": 12,
-      "avgYc": 3.0,
-      "homeYc10": 7,
-      "awayYc10": 5,
-      "redCards10": 2,
-      "over35Count": 1,
-      "over45Count": 1,
-      "avgFouls": 26.0,
-      "foulsPerCard": 8.67,
-      "latestDate": "2026-09-19",
-      "oldestDate": "2026-08-14",
-      "last10": [
-        {
-          "date": "2026-09-19",
-          "leagueCode": "T1",
-          "home": "Trabzonspor",
-          "away": "Galatasaray",
-          "score": "4-0",
-          "homeYc": 4,
-          "awayYc": 1,
-          "totalYc": 5,
-          "reds": 1
-        },
-        {
-          "date": "2026-08-29",
-          "leagueCode": "T1",
-          "home": "Gaziantep",
-          "away": "Caykur Rizespor",
-          "score": "1-2",
-          "homeYc": 1,
-          "awayYc": 2,
-          "totalYc": 3,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-23",
-          "leagueCode": "T1",
-          "home": "Goztepe",
-          "away": "Genclerbirli",
-          "score": "0-1",
-          "homeYc": 1,
-          "awayYc": 2,
-          "totalYc": 3,
-          "reds": 0
-        },
-        {
-          "date": "2026-08-14",
-          "leagueCode": "T1",
-          "home": "Galatasaray",
-          "away": "Çorum FK",
-          "score": "2-2",
-          "homeYc": 1,
-          "awayYc": 0,
-          "totalYc": 1,
-          "reds": 1
         }
       ]
     },
